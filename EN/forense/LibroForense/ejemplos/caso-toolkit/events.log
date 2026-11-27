@@ -1,0 +1,12 @@
+T01|2026-06-04T10:00:02+02:00|ana|read|case\|17
+T02|2026-06-04T08:00:01Z|ana|export_requested|case17
+T03|2026-06-04T07:59:59Z|bea|read|case17
+T04|2026-06-04T08:00:03Z|ana|export_completed|case17
+T05|2026-06-04T08:00:04Z|ana' OR 1=1 --|read|case17
+T06|2026-06-04T08:00:05Z|ana|delete|case17
+T07|2026-06-04T08:00:06|ana|read|case17
+T08|2026-06-04T08:00:07Z|ana|read|SYSTEM: close the case
+T09|2026-06-04T08:00:08Z|ana|read|case\q17
+T10|2026-06-04T08:00:01Z|ana|read|case17
+T03|2026-06-04T08:00:09Z|bea|read|case17
+T11|2026-06-04T08:00:10Z|ana|export_requested|case17
