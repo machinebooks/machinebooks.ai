@@ -1,0 +1,29 @@
+{
+  "source": {
+    "name": "red",
+    "expected_pages": [1, 2, 3],
+    "received_pages": [1, 2],
+    "exception": "EX-RED-1"
+  },
+  "support": {
+    "report_id": "N-1",
+    "attempts": [
+      {"channel": "primary", "status": "failed", "receipt": "R-05"},
+      {"channel": "alternate", "status": "received", "ack_receipt": "R-06"}
+    ]
+  },
+  "handoff": {
+    "case_id": "C-1",
+    "current_version": 4,
+    "accepted": [
+      {"version": 3, "receipt": "R-11"},
+      {"version": 4, "receipt": "R-13"}
+    ]
+  },
+  "action": {
+    "request_status": "accepted",
+    "request_receipt": "R-16",
+    "effect_status": "verified",
+    "effect_receipt": "R-17"
+  }
+}

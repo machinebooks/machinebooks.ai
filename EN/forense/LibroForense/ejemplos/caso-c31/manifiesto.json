@@ -1,0 +1,20 @@
+{
+  "case_id": "C-31",
+  "nature": "paquete sintético original; los hashes verifican estos bytes educativos",
+  "files": [
+    {"id": "C31-F01", "name": "lote-a.csv", "size_bytes": 77, "sha256": "f3cb55c918c464d737e1f56af21c4922406bc9ed98a84705a849fd5fc6af94b7"},
+    {"id": "C31-F02", "name": "lote-b.csv", "size_bytes": 77, "sha256": "08e88adae052d5338e247a0d5169abba2bb97d94583002b29cbe4e716b90ce9d"},
+    {"id": "C31-F03", "name": "objeto-a31.csv", "size_bytes": 77, "sha256": "f3cb55c918c464d737e1f56af21c4922406bc9ed98a84705a849fd5fc6af94b7"},
+    {"id": "C31-F04", "name": "objeto-b31.csv", "size_bytes": 77, "sha256": "08e88adae052d5338e247a0d5169abba2bb97d94583002b29cbe4e716b90ce9d"},
+    {"id": "C31-F05", "name": "host.csv", "size_bytes": 456, "sha256": "ed7612b7cfb837d06cedeb5cbdd4deb263bc8ecde21e4ac5674769a9003fc433"},
+    {"id": "C31-F06", "name": "gateway.csv", "size_bytes": 233, "sha256": "2bab8a450400a8b9baa5b071e007e45105a51d971cbb2b27d90996fad67ac5b3"},
+    {"id": "C31-F07", "name": "cloud.csv", "size_bytes": 525, "sha256": "c95e89d6ce57547f26083dac0a161bb3b7c975aa3a6bcb5901a0e3492b0ad3ca"},
+    {"id": "C31-F08", "name": "accesos.csv", "size_bytes": 144, "sha256": "0a82adb67cbd43a6d84f2ec26a4c5ee053a48a0bb0330e9cd92395a0fa58e6cc"},
+    {"id": "C31-F09", "name": "cobertura.json", "size_bytes": 1020, "sha256": "7fde7490d65b4921f274a6bd97694c57900342994b059f3bafc114c62319a87c"}
+  ],
+  "limits": [
+    "El paquete no procede de un host o servicio real.",
+    "La exportación de accesos solo cubre lecturas autenticadas en A durante un minuto; no permite excluir lecturas anónimas.",
+    "Los estados de nube son declaraciones del CSV educativo; no hay ensayo real de acceso externo."
+  ]
+}

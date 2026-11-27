@@ -1,0 +1,16 @@
+{
+  "case_id": "C-31",
+  "delivery_id": "C31-V02",
+  "structural_coverage_checks_passed": true,
+  "policy_access_consistent": true,
+  "declared_window": {
+    "from_utc": "2026-06-05T10:03:00Z",
+    "to_utc": "2026-06-05T10:04:00Z"
+  },
+  "anonymous_success_event_ids": ["AV31-101"],
+  "anonymous_denied_event_ids": ["AV31-103"],
+  "policy_access_conflict_event_ids": [],
+  "human_reader_identified": false,
+  "outside_window_covered": false,
+  "real_provider_provenance_authenticated": false
+}

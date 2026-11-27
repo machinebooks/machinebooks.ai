@@ -1,0 +1,33 @@
+{
+  "exercise_id": "FED-1",
+  "events": [
+    {"id": "N-01", "site": "north", "asset_id": "N-A17", "display_name": "bridge-01", "time_utc": "2026-01-15T09:10:00Z", "signal": "service_account_use"},
+    {"id": "S-01", "site": "south", "asset_id": "S-B04", "display_name": "bridge-01", "time_utc": "2026-01-15T09:11:00Z", "signal": "maintenance_process"}
+  ],
+  "visibility": {
+    "north": ["N-01"],
+    "south": ["S-01"],
+    "coordinator_raw": []
+  },
+  "shared_summary": {
+    "site": "south",
+    "case_ref": "S-C9",
+    "window_start_utc": "2026-01-15T09:00:00Z",
+    "window_end_utc": "2026-01-15T09:30:00Z",
+    "signal_type": "maintenance_process",
+    "asset_pseudonym": "south-asset-1"
+  },
+  "allowed_summary_fields": ["site", "case_ref", "window_start_utc", "window_end_utc", "signal_type", "asset_pseudonym"],
+  "relations": [
+    {"id": "REL-NAME", "basis": "same_display_name", "state": "rejected", "reason": "identity_bridge_not_demonstrated"},
+    {"id": "REL-TIME", "basis": "overlapping_windows", "state": "candidate", "reason": "requires_local_review"}
+  ],
+  "handoff": {
+    "package_version": 2,
+    "sent": true,
+    "delivered": true,
+    "accepted_version": 1,
+    "exception": "stale_ack",
+    "owner": "coordinator"
+  }
+}

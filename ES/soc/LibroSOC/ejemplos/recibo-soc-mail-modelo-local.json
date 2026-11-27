@@ -1,0 +1,77 @@
+{
+  "backend": "llm",
+  "candidate_ids": [
+    "P-01",
+    "P-02",
+    "P-03",
+    "P-04",
+    "P-05",
+    "P-06"
+  ],
+  "case_id": "C-MAIL-02",
+  "endpoint_host": "127.0.0.1:1234",
+  "errors": [
+    "no observed event cited"
+  ],
+  "input_sha256": "074bb15d653361200d7f308b0d616342593bf0efb012d2ff73bc89de26aa8462",
+  "max_tokens": 1400,
+  "model_id": "books-ai-qa",
+  "proposal": {
+    "case_id": "C-MAIL-02",
+    "decision": "abstain",
+    "evidence_ids": [
+      "P-05"
+    ],
+    "hypotheses": [
+      {
+        "evidence_ids": [
+          "P-05",
+          "P-03"
+        ],
+        "text": "Possible: The partial mail source coverage prevents verification of whether the rule change in P-03 was legitimate or malicious, leaving the actor's intent unconfirmed."
+      },
+      {
+        "evidence_ids": [
+          "P-01",
+          "P-02",
+          "P-04"
+        ],
+        "text": "Possible: The failed sign-in followed by success on the same device could represent normal user behavior or credential stuffing, but the unknown actor status and lack of baseline rate data prevent characterization."
+      }
+    ],
+    "next_queries": [
+      {
+        "reason": "Recover partial mail source to validate rule change legitimacy per SOP-M2",
+        "site_id": "sitio-dos",
+        "tool": "read_mail"
+      },
+      {
+        "reason": "Retrieve historical sign-in baselines for acct-02 to assess P-01 anomaly",
+        "site_id": "sitio-dos",
+        "tool": "read_identity"
+      }
+    ],
+    "questions": [
+      "What is the baseline failure rate for acct-02 to contextualize P-01?",
+      "Can the missing mail audit page (P-05) be recovered to verify the origin of rule RULE-42?"
+    ],
+    "site_id": "sitio-dos"
+  },
+  "proposal_sha256": "f3788085640c4a80c559b0a01b88e52fab43dfcfb803f7224756b1c8fb1aa89a",
+  "proposed_queries": 2,
+  "query_budget": 2,
+  "reasoning_effort": "none",
+  "retrieved_procedures": [
+    "SOP-M2",
+    "SOP-M1"
+  ],
+  "source_coverage": {
+    "change": "complete",
+    "identity": "complete",
+    "mail": "partial",
+    "support": "complete"
+  },
+  "status": "rejected",
+  "system_sha256": "4e36b1f49476225421daba91297add29e999a6cccd623a56251512c6c9531cb7",
+  "task": "triage"
+}

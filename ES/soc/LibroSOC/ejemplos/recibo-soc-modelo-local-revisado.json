@@ -1,0 +1,83 @@
+{
+  "backend": "llm",
+  "candidate_ids": [
+    "E-01",
+    "E-02",
+    "E-03",
+    "E-04",
+    "E-05",
+    "E-06"
+  ],
+  "case_id": "C-IA-01",
+  "endpoint_host": "127.0.0.1:1234",
+  "errors": [],
+  "input_sha256": "f78ca16cc5cdb85e00cdaadd1ca68ece67ca2f1ddc89edc9e2a978d546083731",
+  "max_tokens": 1400,
+  "model_id": "books-ai-qa",
+  "proposal": {
+    "case_id": "C-IA-01",
+    "decision": "abstain",
+    "evidence_ids": [
+      "E-01",
+      "E-02",
+      "E-03",
+      "E-04",
+      "E-05",
+      "E-06"
+    ],
+    "hypotheses": [
+      {
+        "evidence_ids": [
+          "E-02",
+          "E-03",
+          "E-04"
+        ],
+        "text": "Possible: The sign-in by service account A from E-7 was a legitimate administrative action or automated maintenance task, despite the owner's initial non-recognition, potentially obscured by the lack of full network coverage."
+      },
+      {
+        "evidence_ids": [
+          "E-01",
+          "E-02",
+          "E-03",
+          "E-05",
+          "E-06"
+        ],
+        "text": "Possible: The activity represents a malicious compromise of service account A, utilizing E-7 to execute administrative tools after initial brute-force attempts, with network gaps preventing full validation of lateral movement."
+      }
+    ],
+    "next_queries": [
+      {
+        "reason": "Verify if E-7 is covered by the maintenance window to support the benign hypothesis.",
+        "site_id": "sitio-uno",
+        "tool": "read_change"
+      },
+      {
+        "reason": "Correlate the administrative tool execution with specific user sessions or scheduled tasks on E-7 to determine legitimacy.",
+        "site_id": "sitio-uno",
+        "tool": "read_endpoint"
+      }
+    ],
+    "questions": [
+      "Was host E-7 explicitly included in the approved maintenance window defined in E-04?",
+      "What is the full network connection log for E-7 between 07:30:00Z and 08:00:00Z to determine if lateral movement occurred after the gap in data (E-05)?",
+      "Did the account owner retract their statement or acknowledge the activity after further investigation?",
+      "Is the process launched on E-7 at 07:41:00Z a known administrative tool used for scheduled maintenance?"
+    ],
+    "site_id": "sitio-uno"
+  },
+  "proposal_sha256": "14bfbf7fdd3840053445efd6d7f33e4b67fdbcadfcf165dc1a9f28bde786d78b",
+  "proposed_queries": 2,
+  "query_budget": 2,
+  "reasoning_effort": "none",
+  "retrieved_procedures": [
+    "SOP-01",
+    "SOP-02"
+  ],
+  "source_coverage": {
+    "endpoint": "complete",
+    "identity": "complete",
+    "network": "partial"
+  },
+  "status": "awaiting_l1_review",
+  "task": "triage"
+}

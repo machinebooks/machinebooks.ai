@@ -1,0 +1,23 @@
+{
+  "case_id": "C-31",
+  "delivery_id": "C31-V02",
+  "nature": "segunda entrega sintética original, no exportación de un proveedor real",
+  "object": {"tenant": "A", "object_id": "obj-a31", "version": "v1"},
+  "window": {"from_utc": "2026-06-05T10:03:00Z", "to_utc": "2026-06-05T10:04:00Z"},
+  "audit_declares": {
+    "all_auth_modes": true,
+    "success_and_failure": true,
+    "expected_rows": 3,
+    "first_sequence": 101,
+    "last_sequence": 103,
+    "complete_for_object_version_window": true,
+    "body_bytes_meaning": "bytes del cuerpo de respuesta declarados por el registro; no captura de red independiente"
+  },
+  "policy_declares": "intervalos efectivos para el objeto y versión indicados, sin registro externo de aplicación",
+  "limits": [
+    "El conteo y la secuencia permiten comprobar coherencia interna de la exportación, no completitud real del productor.",
+    "No cubre otros objetos, versiones, tenants ni tiempos fuera de la ventana.",
+    "anonymous no identifica una persona, origen o finalidad; un 200 declarado no equivale a prueba pericial externa.",
+    "Ningún archivo acredita cadena de custodia de un proveedor real."
+  ]
+}

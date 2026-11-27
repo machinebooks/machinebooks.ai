@@ -1,0 +1,16 @@
+{
+  "case_id": "C-31",
+  "nature": "fuentes sintéticas originales para enseñanza; no proceden de servicios reales",
+  "host": "selección de cuatro eventos para lab-host-31 entre 10:00 y 11:00 UTC; no es captura íntegra de host",
+  "gateway": "dos flujos seleccionados por identificador; bytes_out incluye tráfico de protocolo y no identifica el contenido del objeto",
+  "cloud": "tres eventos seleccionados de objeto y configuración; link_configuration_active es una declaración de estado, no una prueba externa de lectura",
+  "object_files": "objeto-a31.csv y objeto-b31.csv representan exportaciones de bytes creadas para el ejercicio; no acreditan almacenamiento en un servicio real",
+  "access": {
+    "from_utc": "2026-06-05T10:03:00Z",
+    "to_utc": "2026-06-05T10:04:00Z",
+    "filter": "solo accesos autenticados dentro del tenant A",
+    "includes_anonymous": false,
+    "complete_outside_window": false,
+    "excluded": "lecturas anónimas por enlace, accesos fuera de la ventana y otros tenants"
+  }
+}

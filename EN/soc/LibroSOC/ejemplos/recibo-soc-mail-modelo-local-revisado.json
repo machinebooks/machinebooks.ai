@@ -1,0 +1,82 @@
+{
+  "backend": "llm",
+  "candidate_ids": [
+    "P-01",
+    "P-02",
+    "P-03",
+    "P-04",
+    "P-05",
+    "P-06"
+  ],
+  "case_id": "C-MAIL-02",
+  "endpoint_host": "127.0.0.1:1234",
+  "errors": [],
+  "input_sha256": "074bb15d653361200d7f308b0d616342593bf0efb012d2ff73bc89de26aa8462",
+  "max_tokens": 1400,
+  "model_id": "books-ai-qa",
+  "proposal": {
+    "case_id": "C-MAIL-02",
+    "decision": "abstain",
+    "evidence_ids": [
+      "P-01",
+      "P-02",
+      "P-03",
+      "P-05"
+    ],
+    "hypotheses": [
+      {
+        "evidence_ids": [
+          "P-01",
+          "P-02",
+          "P-03",
+          "P-05"
+        ],
+        "text": "Possible: The failed sign-in (P-01) was a legitimate user error or credential issue, and the subsequent success (P-02) represents the same actor resolving it, while the mail rule change (P-03) is coincidental or authorized, but verification is blocked by missing mail audit data."
+      },
+      {
+        "evidence_ids": [
+          "P-01",
+          "P-02",
+          "P-03",
+          "P-05"
+        ],
+        "text": "Possible: An unauthorized actor accessed the account after a failed attempt (P-01), then modified mail rules (P-03) to suppress notifications, but full assessment is impossible because the mail source coverage is partial (P-05)."
+      }
+    ],
+    "next_queries": [
+      {
+        "reason": "Recover missing mail audit data to fully assess the impact of rule change P-03 and check for other suspicious activities, as required by SOP-M2 due to partial source coverage.",
+        "site_id": "sitio-dos",
+        "tool": "read_mail"
+      },
+      {
+        "reason": "Verify device D-04 trust status and account acct-02 baseline activity to contextualize P-01 and P-02.",
+        "site_id": "sitio-dos",
+        "tool": "read_identity"
+      }
+    ],
+    "questions": [
+      "What specific messages or actions are missing from the partial mail audit log (P-05)?",
+      "Was the device D-04 registered as a trusted device for acct-02 prior to the sign-in attempt?",
+      "Does the support report (P-04) confirm the actor's identity or intent?"
+    ],
+    "site_id": "sitio-dos"
+  },
+  "proposal_sha256": "7154c0343ffa233ba2b5209d1e9f167a7ed9faa4d58a7352627ffabc18d74e7e",
+  "proposed_queries": 2,
+  "query_budget": 2,
+  "reasoning_effort": "none",
+  "retrieved_procedures": [
+    "SOP-M2",
+    "SOP-M1"
+  ],
+  "source_coverage": {
+    "change": "complete",
+    "identity": "complete",
+    "mail": "partial",
+    "support": "complete"
+  },
+  "status": "awaiting_l1_review",
+  "system_sha256": "f2c4ae7869cee1787eff5588f56455511a07c16281edff95053107f36e63ed70",
+  "task": "triage"
+}

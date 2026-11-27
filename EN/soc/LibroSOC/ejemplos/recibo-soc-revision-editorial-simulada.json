@@ -1,0 +1,64 @@
+{
+  "case_id": "C-IA-01",
+  "corrected_proposal": {
+    "case_id": "C-IA-01",
+    "decision": "abstain",
+    "evidence_ids": [
+      "E-01",
+      "E-02",
+      "E-03",
+      "E-04",
+      "E-05",
+      "E-06"
+    ],
+    "hypotheses": [
+      {
+        "evidence_ids": [
+          "E-02",
+          "E-03",
+          "E-06"
+        ],
+        "text": "Possible: The sign-in and tool execution on E-7 were not authorized; E-06 raises this question, but actor and intent remain unknown."
+      },
+      {
+        "evidence_ids": [
+          "E-02",
+          "E-03",
+          "E-04"
+        ],
+        "text": "Possible: The sign-in and tool execution were legitimate administrative work; E-04 covers S-2 but not E-7, so this remains unverified."
+      }
+    ],
+    "next_queries": [
+      {
+        "reason": "Verify if additional context exists for account A's failures and success to establish baseline behavior and authorization.",
+        "site_id": "sitio-uno",
+        "tool": "read_identity"
+      },
+      {
+        "reason": "Check whether approved change E-04 covers E-7 and the observed administrative tool.",
+        "site_id": "sitio-uno",
+        "tool": "read_change"
+      }
+    ],
+    "questions": [
+      "Can the account owner confirm whether the sign-in on E-7 was authorized?",
+      "What baseline puts three failed attempts for account A in context?",
+      "Did the approved change include E-7 and the observed tool execution?",
+      "What does the recovered network page show within this window, and what coverage remains missing?"
+    ],
+    "site_id": "sitio-uno"
+  },
+  "corrected_proposal_sha256": "b98fcf9fce2f8f9ea8f87c12abe0c7d77682a6c8392187f2e96065b639e8b096",
+  "finding": "cited_and_limited",
+  "original_proposal_sha256": "19cea4f797c37fe93650858f590cedc388ebcbbc3ff347e294b2b228963a68a1",
+  "reason": "Editorial simulation: false positive only qualifies interpretation; missing network page cannot rule out movement",
+  "receipt_sha256": "532303c9bb1c71c3797c0fc4ad30a0616e447ac4f6b33f91bc2597ffc66b026b",
+  "reviewer": "L1-B",
+  "simulation": true,
+  "stage": "review",
+  "status": "approved_for_handoff",
+  "triage_seq": 6,
+  "triage_sha256": "f74e1e1a6e38ff4fb5528c39acb24b578b32b6c3defeeb1497da65452d53271d",
+  "version": 4
+}

@@ -1,0 +1,40 @@
+{
+  "case_id": "C-IA-01",
+  "site_id": "sitio-uno",
+  "decision": "abstain",
+  "evidence_ids": [
+    "E-02",
+    "E-03",
+    "E-04",
+    "E-05",
+    "E-06"
+  ],
+  "hypotheses": [
+    {
+      "text": "Possible: The sign-in and execution may be unauthorized.",
+      "evidence_ids": [
+        "E-02",
+        "E-03",
+        "E-06"
+      ]
+    },
+    {
+      "text": "Possible: Maintenance may explain the tool, but E-7 is absent from the listed change scope; authorization remains unresolved.",
+      "evidence_ids": [
+        "E-03",
+        "E-04"
+      ]
+    }
+  ],
+  "questions": [
+    "Did the approved change include E-7 and account A?",
+    "Can the missing network page be recovered?"
+  ],
+  "next_queries": [
+    {
+      "tool": "read_change",
+      "site_id": "sitio-uno",
+      "reason": "Verify the scope of the approved change."
+    }
+  ]
+}

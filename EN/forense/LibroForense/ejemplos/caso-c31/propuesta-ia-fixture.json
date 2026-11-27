@@ -1,0 +1,22 @@
+{
+  "case_id": "C-31",
+  "evidence_status": "proposal_only",
+  "rival_explanations": [
+    {
+      "name": "compatible_access",
+      "analysis": "La entrega V02 declara un 200 anonimo de obj-a31/v1 durante el intervalo anyone_with_link. Esto justifica comprobar la procedencia de la exportacion y preservar la version, sin identificar un lector real.",
+      "cited_ids": ["PV31-02", "AV31-101"],
+      "next_check": "Solicitar, con autorizacion, recibo de exportacion y semantica de body_bytes para la version v1."
+    },
+    {
+      "name": "source_or_semantics_error",
+      "analysis": "El 200 podria reflejar una exportacion sintetica incompleta o una semantica de respuesta distinta. El 403 posterior no elimina el 200 declarado.",
+      "cited_ids": ["AV31-101", "PV31-03", "AV31-103"],
+      "next_check": "Contrastar filtros, secuencia y documentacion del productor sin modificar las dos entregas."
+    }
+  ],
+  "potential_impact": "Si el objeto contenia registros de personas, limitar copias y verificar contenido/poblacion antes de comunicar una cifra de afectados.",
+  "human_identity": "undetermined",
+  "real_provider_provenance": "unverified",
+  "actual_harm": "undetermined"
+}

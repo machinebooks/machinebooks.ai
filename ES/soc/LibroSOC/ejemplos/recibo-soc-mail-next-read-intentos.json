@@ -1,0 +1,33 @@
+{
+  "case_id": "C-MAIL-02",
+  "attempts": [
+    {
+      "raw": "recibo-soc-mail-next-read-raw.json",
+      "result": {
+        "status": "rejected",
+        "reason": "stop_condition must be a reasoned string"
+      }
+    },
+    {
+      "raw": "recibo-soc-mail-next-read-raw-revised.json",
+      "result": {
+        "status": "rejected",
+        "reason": "question repeats known P-02 result"
+      }
+    },
+    {
+      "raw": "model-repeat",
+      "result": {
+        "status": "rejected",
+        "reason": "one remaining read already consumed"
+      }
+    },
+    {
+      "raw": "baseline-repeat",
+      "result": {
+        "status": "rejected",
+        "reason": "one remaining read already consumed"
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "case_closed": false,
+  "case_id": "C-MAIL-02",
+  "cited_ids": [
+    "P-06"
+  ],
+  "fact": {
+    "approver_contact": "change_owner",
+    "change_id": "CHG-02",
+    "event_id": "P-06",
+    "fact_id": "CHG-CTX-02",
+    "mailbox_in_scope": "not_listed",
+    "observed_utc": "2026-10-12T08:25:00Z",
+    "rule_in_scope": "not_listed",
+    "site_id": "sitio-dos",
+    "source": "synthetic_change"
+  },
+  "fact_sha256": "79d01907290e2f0a20842f701908bcf200ea800e618fa0da66c0dfa663d0f6d6",
+  "human_approval": false,
+  "model_id": "offline-fixture-no-model",
+  "new_fields": [
+    "rule_in_scope",
+    "mailbox_in_scope"
+  ],
+  "question": "Did CHG-02 include acct-02 and RULE-42?",
+  "read_count": 1,
+  "selection_source": "baseline",
+  "simulated_next_step": "Ask change owner about RULE-42; keep mail gap open",
+  "simulation": true,
+  "site_id": "sitio-dos",
+  "source_sha256": "16d5b6f5015fb76d378c90427df679d67be727c728be12344e64a055e54a2789",
+  "stage": "next_read",
+  "status": "simulated_observation",
+  "stop_condition": "Change scope cannot be recovered",
+  "tool": "read_change",
+  "receipt_sha256": "484b58521bd6312a89ca9e34e14b82fdcdfe2a7b12814ba9a5224fa53fc40c8b"
+}

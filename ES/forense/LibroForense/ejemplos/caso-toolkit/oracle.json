@@ -1,0 +1,11 @@
+{
+  "accepted_ids": ["T01", "T02", "T03", "T04", "T05", "T08", "T10", "T11"],
+  "rejected": [
+    {"line": 6, "reason": "unknown_action"},
+    {"line": 7, "reason": "explicit_timezone_required"},
+    {"line": 9, "reason": "invalid_escape"},
+    {"line": 11, "reason": "duplicate_id"}
+  ],
+  "timeline": ["T03", "T02", "T10", "T01", "T04", "T05", "T08", "T11"],
+  "ana_completed": [["T04", "2026-06-04T08:00:03Z", "export_completed", "case17", 4]]
+}

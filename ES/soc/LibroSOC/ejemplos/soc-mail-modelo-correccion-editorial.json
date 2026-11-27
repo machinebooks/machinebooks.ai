@@ -1,0 +1,46 @@
+{
+  "case_id": "C-MAIL-02",
+  "decision": "abstain",
+  "evidence_ids": [
+    "P-02",
+    "P-03",
+    "P-04",
+    "P-05",
+    "P-06"
+  ],
+  "hypotheses": [
+    {
+      "text": "Possible: an authorized user or administrator created RULE-42 after the sign-in; the available record does not establish the actor or approval for that rule.",
+      "evidence_ids": [
+        "P-02",
+        "P-03",
+        "P-06"
+      ]
+    },
+    {
+      "text": "Possible: an unauthorized actor created RULE-42 after the sign-in; the sequence and N1 report warrant investigation but identify neither actor nor intent.",
+      "evidence_ids": [
+        "P-02",
+        "P-03",
+        "P-04"
+      ]
+    }
+  ],
+  "next_queries": [
+    {
+      "tool": "read_mail",
+      "site_id": "sitio-dos",
+      "reason": "Check RULE-42 ownership and recover the missing audit page."
+    },
+    {
+      "tool": "read_change",
+      "site_id": "sitio-dos",
+      "reason": "Check whether CHG-02 included acct-02 and RULE-42."
+    }
+  ],
+  "questions": [
+    "Can an authenticated owner and change approver confirm RULE-42 for acct-02?",
+    "Can the missing mail audit page be recovered before assessing other message activity?"
+  ],
+  "site_id": "sitio-dos"
+}

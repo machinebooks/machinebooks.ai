@@ -1,0 +1,16 @@
+{
+  "expected_ids": ["E-01", "E-02", "E-03", "E-04", "E-05", "E-06", "E-07", "E-08", "E-09", "E-10", "E-11", "E-12"],
+  "pages": [
+    {"page": 1, "status": "ok", "ids": ["E-01", "E-02", "E-03", "E-04"], "persisted": true, "cursor_out": "page-1"},
+    {"page": 2, "status": "ok", "ids": ["E-05", "E-06", "E-07", "E-08"], "persisted": true, "cursor_out": "page-2"},
+    {"page": 2, "status": "ok", "ids": ["E-05", "E-06", "E-07", "E-08"], "persisted": true, "cursor_out": "page-2"},
+    {"page": 3, "status": "error", "ids": [], "persisted": false, "cursor_out": null}
+  ],
+  "committed_cursor": "page-2",
+  "exception": "EX-PAGE-3",
+  "claimed_complete": false,
+  "cursor_expired": true,
+  "restart_from_safe_window": true,
+  "correction": {"id": "E-03", "old_version": 1, "new_version": 2, "old_preserved": true},
+  "late_event": {"id": "E-13", "event_time_in_window": true, "published_after_read": true, "reevaluation_assigned": true}
+}

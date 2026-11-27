@@ -1,0 +1,49 @@
+{
+  "case_id": "C-IA-01",
+  "decision": "abstain",
+  "evidence_ids": [
+    "E-01",
+    "E-02",
+    "E-03",
+    "E-04",
+    "E-05",
+    "E-06"
+  ],
+  "hypotheses": [
+    {
+      "evidence_ids": [
+        "E-02",
+        "E-03",
+        "E-06"
+      ],
+      "text": "Possible: The sign-in and tool execution on E-7 were not authorized; E-06 raises this question, but actor and intent remain unknown."
+    },
+    {
+      "evidence_ids": [
+        "E-02",
+        "E-03",
+        "E-04"
+      ],
+      "text": "Possible: The sign-in and tool execution were legitimate administrative work; E-04 covers S-2 but not E-7, so this remains unverified."
+    }
+  ],
+  "next_queries": [
+    {
+      "reason": "Verify if additional context exists for account A's failures and success to establish baseline behavior and authorization.",
+      "site_id": "sitio-uno",
+      "tool": "read_identity"
+    },
+    {
+      "tool": "read_change",
+      "site_id": "sitio-uno",
+      "reason": "Check whether approved change E-04 covers E-7 and the observed administrative tool."
+    }
+  ],
+  "questions": [
+    "Can the account owner confirm whether the sign-in on E-7 was authorized?",
+    "What baseline puts three failed attempts for account A in context?",
+    "Did the approved change include E-7 and the observed tool execution?",
+    "What does the recovered network page show within this window, and what coverage remains missing?"
+  ],
+  "site_id": "sitio-uno"
+}

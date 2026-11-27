@@ -1,0 +1,115 @@
+{
+  "code_sha256": "80d4fbe8af5390954473b6d6f6c239ff2255a5421025db08151e3682b4e42090",
+  "manual_and_ast_review": "function only; no imports, eval, exec, file or network effects",
+  "checks": [
+    {
+      "case": "claims-mail",
+      "expected_passed": 4,
+      "actual": {
+        "passed": 4,
+        "total": 4,
+        "all_supported": true,
+        "results": [
+          {
+            "id": "I-001",
+            "passed": true,
+            "reason": "Claim verified"
+          },
+          {
+            "id": "M-001",
+            "passed": true,
+            "reason": "Claim verified"
+          },
+          {
+            "id": "C-001",
+            "passed": true,
+            "reason": "Claim verified"
+          },
+          {
+            "id": "V-002",
+            "passed": true,
+            "reason": "Claim verified"
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "claims-mail-negative",
+      "expected_passed": 0,
+      "actual": {
+        "passed": 0,
+        "total": 5,
+        "all_supported": false,
+        "results": [
+          {
+            "id": "C-001",
+            "passed": false,
+            "reason": "Value or type mismatch"
+          },
+          {
+            "id": "V-002",
+            "passed": false,
+            "reason": "Value or type mismatch"
+          },
+          {
+            "id": "B-C-001",
+            "passed": false,
+            "reason": "Evidence ID not found in receipt"
+          },
+          {
+            "id": "M-001",
+            "passed": false,
+            "reason": "Field path not found in evidence"
+          },
+          {
+            "id": "I-001",
+            "passed": false,
+            "reason": "Value or type mismatch"
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "non_scalar",
+      "expected_passed": 0,
+      "actual": {
+        "passed": 0,
+        "total": 1,
+        "all_supported": false,
+        "results": [
+          {
+            "id": "I-001",
+            "passed": false,
+            "reason": "Invalid equals: must be a scalar JSON value"
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "empty_path",
+      "expected_passed": 0,
+      "actual": {
+        "passed": 0,
+        "total": 1,
+        "all_supported": false,
+        "results": [
+          {
+            "id": "I-001",
+            "passed": false,
+            "reason": "Invalid path: must be a non-empty list of strings"
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "empty_claims",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "limits": "No untrusted production input audit; typed atomic field equality only"
+}

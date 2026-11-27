@@ -1,0 +1,5 @@
+event_id,time_utc,host,process_key,pid,image,account,action,run_id
+PR-01,2026-06-02T09:00:00Z,lab-01,P410-A,410,scheduler,svc-local,start,
+PR-02,2026-06-02T09:05:01Z,lab-01,P204-A,204,report-worker,svc-report,start,R-07
+PR-03,2026-06-02T09:06:10Z,lab-01,P204-A,204,report-worker,svc-report,stop,R-07
+PR-04,2026-06-02T10:02:00Z,lab-01,P204-B,204,console-helper,user-ana,start,

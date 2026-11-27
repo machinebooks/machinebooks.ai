@@ -1,0 +1,30 @@
+{
+  "case_id": "C-MAIL-02",
+  "site_id": "sitio-dos",
+  "simulation": true,
+  "responses": {
+    "read_identity": {
+      "fact_id": "ID-CTX-02",
+      "source": "synthetic_identity",
+      "site_id": "sitio-dos",
+      "event_id": "P-02",
+      "account": "acct-02",
+      "device": "D-04",
+      "auth_method": "password_plus_totp",
+      "device_posture": "unmanaged",
+      "actor_identity": "not_established",
+      "observed_utc": "2026-10-12T08:12:00Z"
+    },
+    "read_change": {
+      "fact_id": "CHG-CTX-02",
+      "source": "synthetic_change",
+      "site_id": "sitio-dos",
+      "event_id": "P-06",
+      "change_id": "CHG-02",
+      "rule_in_scope": "not_listed",
+      "mailbox_in_scope": "not_listed",
+      "approver_contact": "change_owner",
+      "observed_utc": "2026-10-12T08:25:00Z"
+    }
+  }
+}

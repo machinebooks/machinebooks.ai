@@ -1,0 +1,39 @@
+{
+  "case_closed": false,
+  "case_id": "C-MAIL-02",
+  "cited_ids": [
+    "P-02",
+    "P-04"
+  ],
+  "fact": {
+    "account": "acct-02",
+    "actor_identity": "not_established",
+    "auth_method": "password_plus_totp",
+    "device": "D-04",
+    "device_posture": "unmanaged",
+    "event_id": "P-02",
+    "fact_id": "ID-CTX-02",
+    "observed_utc": "2026-10-12T08:12:00Z",
+    "site_id": "sitio-dos",
+    "source": "synthetic_identity"
+  },
+  "fact_sha256": "625cedc354e0d0407c1bd9728cc3b202a70f10d07263f0e5448b0eefe3fad254",
+  "human_approval": false,
+  "model_id": "books-ai-qa",
+  "new_fields": [
+    "auth_method",
+    "device_posture"
+  ],
+  "question": "What was the authentication method and device posture at the time of the sign-in attempt?",
+  "read_count": 1,
+  "selection_source": "model",
+  "simulated_next_step": "Ask authenticated owner about D-04; keep mail gap open",
+  "simulation": true,
+  "site_id": "sitio-dos",
+  "source_sha256": "536f407356cabace1c480e2d6db0555136a907f0b1024a979474a10cb9ff8f83",
+  "stage": "next_read",
+  "status": "simulated_observation",
+  "stop_condition": "Identity source provides no additional context beyond success/failure",
+  "tool": "read_identity",
+  "receipt_sha256": "1dfe66d4d7b06ce35b22ddfca088a1493ed891cce5e233532ad476100c434097"
+}

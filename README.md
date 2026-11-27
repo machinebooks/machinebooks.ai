@@ -26,9 +26,20 @@ Each book examines how a professional profile applies AI capabilities, tool cont
 | 12 | *Anatomy of an AI Agent* | *Anatomía de un Agente de IA* | [`EN/agents/`](EN/agents/) | [`ES/agents/`](ES/agents/) |
 | 13 | *Anatomy of a Corporate AI Platform* | *Anatomía de una Plataforma IA Corporativa* | [`EN/aigateway/`](EN/aigateway/) | [`ES/aigateway/`](ES/aigateway/) |
 
+| 14 | *AI-Native SOC and the Machine* | *SOC IA Native y la Máquina* | [`EN/soc/`](EN/soc/) | [`ES/soc/`](ES/soc/) |
+| 15 | *AI Forensics and the Machine* | *IA Forensic y la Máquina* | [`EN/forense/`](EN/forense/) | [`ES/forense/`](ES/forense/) |
+
 Publication status varies by title and language; the editing and unavailable-material entries above are not publication or companion-availability claims. Visit **[machinebooks.ai](https://machinebooks.ai/)** for current book details, sample chapters, and purchase links.
 
 El estado de publicación varía por título e idioma. Las entradas en edición o con material no disponible no anuncian publicación ni disponibilidad de ejemplos. Consulta **[machinebooks.ai](https://machinebooks.ai/)** para los detalles y enlaces actuales.
+
+## SOC and Forensics companion release — 27 November 2026
+
+SOC and Forensics are published in Spanish and English paperback. Their original executable examples, synthetic fixtures and tests are now available in the four folders above. ES/EN share identical code, preserving the paths used in both books. See each folder for commands and limits. MIT covers these examples only; private platforms and manuscripts are excluded. Deterministic tests do not establish fresh model inference.
+
+SOC y Forense están publicados en tapa blanda en español e inglés. Sus ejemplos ejecutables originales, fixtures sintéticos y pruebas están disponibles en las cuatro carpetas anteriores. ES/EN comparten código idéntico y las rutas de los libros. Consulta las instrucciones de cada carpeta.
+
+The 26 earlier technical Kindle editions are withdrawn. Gateway's restored paperback covers and all four SOC/Forensics paperbacks were verified Live without pending updates; the older status notes below are historical.
 
 ## Review status — 12 October 2026
 

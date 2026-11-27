@@ -1,0 +1,47 @@
+{
+  "case_id": "F-12",
+  "nature": "synthetic_educational",
+  "hash_algorithm": "SHA-256",
+  "sources": [
+    {
+      "source_id": "F12-01",
+      "file": "correo-original.eml",
+      "size_bytes": 401,
+      "sha256": "5854d4a1c06c8229d91b7898395872b7afcdc396c613e1ba0ed469767bde21fb",
+      "coverage": "Mensaje de referencia ficticio; no acredita entrega o lectura por una persona"
+    },
+    {
+      "source_id": "F12-02",
+      "file": "factura.txt",
+      "size_bytes": 274,
+      "sha256": "3e6a500cf6b00aebb4da512da82f6f55a1e7981fe047692d940d7a0ab1795a48",
+      "coverage": "Factura ficticia con referencia original, separada del correo"
+    },
+    {
+      "source_id": "F12-03",
+      "file": "correo-cambio.eml",
+      "size_bytes": 490,
+      "sha256": "ff950eb48babd4acf9bdb88fde9ef4525230e8ed47e4ec17244e1df5339dd065",
+      "coverage": "Mensaje de cambio ficticio; remitente visible e In-Reply-To son datos declarados en el mensaje"
+    },
+    {
+      "source_id": "F12-04",
+      "file": "orden-pago.csv",
+      "size_bytes": 131,
+      "sha256": "99496d0208cc1dd5a7c8c4b2281ca032a9eb9acd6822b1394776ecbfadd77ede",
+      "coverage": "Orden de pago ficticia; ordered no confirma liquidación, recepción ni pérdida definitiva"
+    }
+  ],
+  "questions": [
+    "¿Qué instrucción de pago figuraba en la factura de referencia?",
+    "¿Qué instrucción diferente apareció en el mensaje posterior?",
+    "¿Qué referencia se usó al ordenar el pago?",
+    "¿Qué fuente independiente faltaría para determinar liquidación y destinatario final?"
+  ],
+  "negative_controls": [
+    "El encabezado In-Reply-To no acredita que el remitente del mensaje posterior sea el proveedor original.",
+    "La similitud entre dominios no identifica a un autor humano ni prueba por sí sola un delito.",
+    "El estado ordered no equivale a settled, received o irrecoverable."
+  ],
+  "limitations": "Todo el paquete es original y sintético. No contiene cuentas bancarias reales ni prueba una víctima, transacción o plataforma de producción."
+}

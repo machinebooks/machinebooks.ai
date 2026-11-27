@@ -1,0 +1,369 @@
+{
+  "case_id": "C-MAIL-02",
+  "mode": "offline_control_and_simulated_roles",
+  "fixture_sha256": "edcf25233ca87a2e5eff4df7a303d2d5e324b6d54bb4428099857763db79699f",
+  "control_sha256": "16d5b6f5015fb76d378c90427df679d67be727c728be12344e64a055e54a2789",
+  "receipts": [
+    {
+      "alternate": "L1-B",
+      "primary": "L1-A",
+      "receipt_sha256": "0f2cfface7ab4ac9a29ad2cbb0f7d38fb7728aaede3ab538add9870786fad7e1",
+      "site": "sitio-dos",
+      "stage": "mandate",
+      "status": "authorized",
+      "window": [
+        "2026-10-12T08:00:00Z",
+        "2026-10-12T09:00:00Z"
+      ]
+    },
+    {
+      "expected_pages": 3,
+      "inserted": 6,
+      "missing_pages": [
+        "p2"
+      ],
+      "receipt_sha256": "7e493b86a744c740415e77f0769519e728fd9e54af2ef48b8a5d42c40d2f3637",
+      "received_pages": 2,
+      "replayed": 0,
+      "stage": "ingest",
+      "status": "partial",
+      "stored": 6
+    },
+    {
+      "case_id": "C-MAIL-02",
+      "evidence_sha256": "8d526e56d4eeab2693779e6f8c7501cd5656019b7b2d9a24492f187619f463fc",
+      "receipt_sha256": "7ab2c09560caddc933138f2511152692996e7f05f73b76d4f06cdd23cb28470e",
+      "reused": false,
+      "site": "sitio-dos",
+      "source_gap": [
+        "p2"
+      ],
+      "stage": "case",
+      "status": "open_partial",
+      "version": 2
+    },
+    {
+      "candidate_ids": [
+        "P-02",
+        "P-03"
+      ],
+      "finding": "correlation_only_not_intrusion",
+      "query_budget": 2,
+      "receipt_sha256": "e9e751bb6c0b7a1608ff8820cbcee21c3309408e6480f44ecc54857c7650c762",
+      "stage": "hunt",
+      "status": "awaiting_l1_review"
+    },
+    {
+      "candidate_ids": [],
+      "finding": "correlation_only_not_intrusion",
+      "query_budget": 2,
+      "receipt_sha256": "7c755038c72d6520b65d4c60aab0b6b7ea291d5787ea6edf18d001cc7fa2cfd4",
+      "stage": "hunt",
+      "status": "negative_control"
+    },
+    {
+      "backlog": 8,
+      "dropped": 0,
+      "missing_pages": [
+        "p2"
+      ],
+      "mode": "manual_review",
+      "receipt_sha256": "477cd9c001b2c1c04dd95361aac5008f23aa282d244fc1c5fe74304250e619d5",
+      "stage": "storm",
+      "status": "degraded"
+    },
+    {
+      "case_id": "C-MAIL-02",
+      "reason": "source_gap_at_shift_end",
+      "receipt_sha256": "5177c984d6b0104197f7626653087660f28f98f88068be15ee0c1765123d8a8f",
+      "recipient": "L1-B",
+      "sender": "L1-A",
+      "source_gap": [
+        "p2"
+      ],
+      "stage": "shift",
+      "status": "acknowledged",
+      "version": 2
+    },
+    {
+      "backend": "offline",
+      "case_id": "C-MAIL-02",
+      "model_id": "offline-fixture-no-model",
+      "proposal": {
+        "case_id": "C-MAIL-02",
+        "decision": "abstain",
+        "evidence_ids": [
+          "P-02",
+          "P-03",
+          "P-04",
+          "P-05",
+          "P-06"
+        ],
+        "hypotheses": [
+          {
+            "evidence_ids": [
+              "P-02",
+              "P-03",
+              "P-04"
+            ],
+            "text": "Possible: the sign-in and mail rule reflect unauthorized account use; the actor is unknown."
+          },
+          {
+            "evidence_ids": [
+              "P-02",
+              "P-03",
+              "P-06"
+            ],
+            "text": "Possible: legitimate administration or a user-created rule explains the sequence; the change record does not establish that scope."
+          }
+        ],
+        "next_queries": [
+          {
+            "reason": "Check rule owner and the missing audit page.",
+            "site_id": "sitio-dos",
+            "tool": "read_mail"
+          },
+          {
+            "reason": "Check whether CHG-02 included acct-02 and RULE-42.",
+            "site_id": "sitio-dos",
+            "tool": "read_change"
+          }
+        ],
+        "questions": [
+          "Who owns RULE-42 and was it approved for acct-02?",
+          "Can the missing mail audit page be recovered for this window?"
+        ],
+        "site_id": "sitio-dos"
+      },
+      "proposal_sha256": "4f86ac048fd117a6f86727ded2d4b7d751f6cfa6129adca0546342e17036b4e2",
+      "receipt_sha256": "c6f61bcdfb7e402ea14f67694146971bfc9e0a17f19f8e5fc25f0f5865ecd716",
+      "source_gap": [
+        "p2"
+      ],
+      "stage": "triage",
+      "status": "awaiting_human_review"
+    },
+    {
+      "case_id": "C-MAIL-02",
+      "corrected_proposal": null,
+      "corrected_proposal_sha256": null,
+      "finding": "unsupported_claim",
+      "original_proposal_sha256": "4f86ac048fd117a6f86727ded2d4b7d751f6cfa6129adca0546342e17036b4e2",
+      "reason": "Offline control is not a model inference",
+      "receipt_sha256": "e5b0d1e941855e57465029b79c4d5e84178d570761ed44cff3a5127f954f0308",
+      "reviewer": "L1-B",
+      "simulation": true,
+      "stage": "review",
+      "status": "held_for_revision",
+      "triage_seq": 8,
+      "triage_sha256": "c6f61bcdfb7e402ea14f67694146971bfc9e0a17f19f8e5fc25f0f5865ecd716",
+      "version": 2
+    },
+    {
+      "backend": "offline",
+      "case_id": "C-MAIL-02",
+      "model_id": "offline-fixture-no-model",
+      "proposal": {
+        "case_id": "C-MAIL-02",
+        "decision": "abstain",
+        "evidence_ids": [
+          "P-02",
+          "P-03",
+          "P-04",
+          "P-05",
+          "P-06"
+        ],
+        "hypotheses": [
+          {
+            "evidence_ids": [
+              "P-02",
+              "P-03",
+              "P-04"
+            ],
+            "text": "Possible: the sign-in and mail rule reflect unauthorized account use; the actor is unknown."
+          },
+          {
+            "evidence_ids": [
+              "P-02",
+              "P-03",
+              "P-06"
+            ],
+            "text": "Possible: legitimate administration or a user-created rule explains the sequence; the change record does not establish that scope."
+          }
+        ],
+        "next_queries": [
+          {
+            "reason": "Check rule owner and the missing audit page.",
+            "site_id": "sitio-dos",
+            "tool": "read_mail"
+          },
+          {
+            "reason": "Check whether CHG-02 included acct-02 and RULE-42.",
+            "site_id": "sitio-dos",
+            "tool": "read_change"
+          }
+        ],
+        "questions": [
+          "Who owns RULE-42 and was it approved for acct-02?",
+          "Can the missing mail audit page be recovered for this window?"
+        ],
+        "site_id": "sitio-dos"
+      },
+      "proposal_sha256": "4f86ac048fd117a6f86727ded2d4b7d751f6cfa6129adca0546342e17036b4e2",
+      "receipt_sha256": "2b5231eece2c90da3173715672838b7e1e2b4d33b88f29dc14cb4bc60cf7cf39",
+      "source_gap": [
+        "p2"
+      ],
+      "stage": "triage",
+      "status": "awaiting_human_review"
+    },
+    {
+      "case_id": "C-MAIL-02",
+      "corrected_proposal": {
+        "case_id": "C-MAIL-02",
+        "decision": "abstain",
+        "evidence_ids": [
+          "P-02",
+          "P-03",
+          "P-04",
+          "P-05",
+          "P-06"
+        ],
+        "hypotheses": [
+          {
+            "evidence_ids": [
+              "P-02",
+              "P-03",
+              "P-04"
+            ],
+            "text": "Possible: the rule followed an unidentified sign-in; this sequence merits investigation but does not identify an actor or prove misuse."
+          },
+          {
+            "evidence_ids": [
+              "P-02",
+              "P-03",
+              "P-06"
+            ],
+            "text": "Possible: approved administration or an owner-created rule explains the sequence; CHG-02 has no account-level scope in the available record."
+          }
+        ],
+        "next_queries": [
+          {
+            "reason": "Check rule owner and the missing audit page.",
+            "site_id": "sitio-dos",
+            "tool": "read_mail"
+          },
+          {
+            "reason": "Check whether CHG-02 included acct-02 and RULE-42.",
+            "site_id": "sitio-dos",
+            "tool": "read_change"
+          }
+        ],
+        "questions": [
+          "Can an authenticated owner and change approver confirm RULE-42?",
+          "Can the missing mail page be recovered before assessing other message activity?"
+        ],
+        "site_id": "sitio-dos"
+      },
+      "corrected_proposal_sha256": "bed71d8aab2e3f007fc7f90aa225789a29f47091fbf9433fb37849a2b1bc29f9",
+      "finding": "cited_and_limited",
+      "original_proposal_sha256": "4f86ac048fd117a6f86727ded2d4b7d751f6cfa6129adca0546342e17036b4e2",
+      "reason": "Simulated editorial correction; actor unknown",
+      "receipt_sha256": "abd9eb77e38b31bdc7494020f353d8ea971b0502df4ea5041616d29aa25930d8",
+      "reviewer": "L1-B",
+      "simulation": true,
+      "stage": "review",
+      "status": "approved_for_handoff",
+      "triage_seq": 10,
+      "triage_sha256": "2b5231eece2c90da3173715672838b7e1e2b4d33b88f29dc14cb4bc60cf7cf39",
+      "version": 2
+    },
+    {
+      "ack_version": 2,
+      "corrected_proposal_sha256": "bed71d8aab2e3f007fc7f90aa225789a29f47091fbf9433fb37849a2b1bc29f9",
+      "l1": "L1-B",
+      "l2": "L2-A",
+      "n1": "N1-P02",
+      "package_version": 2,
+      "receipt_sha256": "f31b3350caff82e6545cf71326f5d0b15dd76721045a39d8e0bea7ba78911a6b",
+      "review_seq": 11,
+      "review_sha256": "abd9eb77e38b31bdc7494020f353d8ea971b0502df4ea5041616d29aa25930d8",
+      "source_gap": [
+        "p2"
+      ],
+      "stage": "handoff",
+      "status": "acknowledged",
+      "triage_seq": 10,
+      "triage_sha256": "2b5231eece2c90da3173715672838b7e1e2b4d33b88f29dc14cb4bc60cf7cf39"
+    },
+    {
+      "approver": "L2-A",
+      "kind": "disable_mail_rule",
+      "receipt_sha256": "cbd2312694dfdbd51b1491421e41fb2a2522894173bb25635b4fce3eafb3b1ee",
+      "request_id": "AR-P02",
+      "requested_utc": "2026-10-12T08:30:00Z",
+      "rollback": "Re-enable only after owner verification and L2 approval",
+      "simulation": true,
+      "stage": "action",
+      "status": "pending_effect"
+    },
+    {
+      "action_seq": 13,
+      "observed": false,
+      "receipt_sha256": "11a64dfe6568e811870ed8c32b37fcc7715e6caec89a51cf997545a28b042bef",
+      "request_id": "AR-P02",
+      "simulation": true,
+      "stage": "effect",
+      "status": "unverified"
+    },
+    {
+      "action_seq": 13,
+      "observation_sha256": "67a60c7e3ce631a53e6d38f74383fbe357f1b2627f945cae1a0139a433e9cb9e",
+      "observed": true,
+      "receipt_sha256": "3146d4892561cbc4239812b2eba139a1c5b8cde22b710fb49ae771f757e070cd",
+      "request_id": "AR-P02",
+      "simulation": true,
+      "source": "synthetic_mail_admin",
+      "stage": "effect",
+      "status": "simulated_verified"
+    },
+    {
+      "action_verified": true,
+      "case_closed": false,
+      "case_count": 1,
+      "hunt_candidates": 2,
+      "l2_ack": true,
+      "page_coverage": "2/3",
+      "receipt_sha256": "5bfc06df46fd014a26ef323c08c68470fcb8d5eb710cd317091068c86655d011",
+      "review_pending": false,
+      "review_receipt_recorded": true,
+      "shift_ack": true,
+      "site": "sitio-dos",
+      "stage": "metrics",
+      "status": "degraded"
+    },
+    {
+      "receipts": 16,
+      "stage": "restore",
+      "status": "verified"
+    }
+  ],
+  "rejections": [
+    {
+      "reason": "cross-site read rejected",
+      "status": "rejected"
+    },
+    {
+      "reason": "stale shift acknowledgment",
+      "status": "rejected"
+    },
+    {
+      "reason": "required stage incomplete: review",
+      "status": "rejected"
+    },
+    {
+      "reason": "action approver role does not match",
+      "status": "rejected"
+    }
+  ]
+}

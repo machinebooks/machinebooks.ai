@@ -1,0 +1,145 @@
+{
+  "case_id": "C-MAIL-02",
+  "simulation": true,
+  "independent_human_approval": false,
+  "model_receipt": "recibo-soc-mail-modelo-local-revisado.json",
+  "triage": {
+    "backend": "llm",
+    "case_id": "C-MAIL-02",
+    "model_id": "books-ai-qa",
+    "proposal": {
+      "case_id": "C-MAIL-02",
+      "decision": "abstain",
+      "evidence_ids": [
+        "P-01",
+        "P-02",
+        "P-03",
+        "P-05"
+      ],
+      "hypotheses": [
+        {
+          "evidence_ids": [
+            "P-01",
+            "P-02",
+            "P-03",
+            "P-05"
+          ],
+          "text": "Possible: The failed sign-in (P-01) was a legitimate user error or credential issue, and the subsequent success (P-02) represents the same actor resolving it, while the mail rule change (P-03) is coincidental or authorized, but verification is blocked by missing mail audit data."
+        },
+        {
+          "evidence_ids": [
+            "P-01",
+            "P-02",
+            "P-03",
+            "P-05"
+          ],
+          "text": "Possible: An unauthorized actor accessed the account after a failed attempt (P-01), then modified mail rules (P-03) to suppress notifications, but full assessment is impossible because the mail source coverage is partial (P-05)."
+        }
+      ],
+      "next_queries": [
+        {
+          "reason": "Recover missing mail audit data to fully assess the impact of rule change P-03 and check for other suspicious activities, as required by SOP-M2 due to partial source coverage.",
+          "site_id": "sitio-dos",
+          "tool": "read_mail"
+        },
+        {
+          "reason": "Verify device D-04 trust status and account acct-02 baseline activity to contextualize P-01 and P-02.",
+          "site_id": "sitio-dos",
+          "tool": "read_identity"
+        }
+      ],
+      "questions": [
+        "What specific messages or actions are missing from the partial mail audit log (P-05)?",
+        "Was the device D-04 registered as a trusted device for acct-02 prior to the sign-in attempt?",
+        "Does the support report (P-04) confirm the actor's identity or intent?"
+      ],
+      "site_id": "sitio-dos"
+    },
+    "proposal_sha256": "7154c0343ffa233ba2b5209d1e9f167a7ed9faa4d58a7352627ffabc18d74e7e",
+    "receipt_sha256": "72f2828a7ab789e7987df12ab15020103e504444af1fe49dd98696f572128af4",
+    "source_gap": [
+      "p2"
+    ],
+    "stage": "triage",
+    "status": "awaiting_human_review"
+  },
+  "review": {
+    "case_id": "C-MAIL-02",
+    "corrected_proposal": {
+      "case_id": "C-MAIL-02",
+      "decision": "abstain",
+      "evidence_ids": [
+        "P-02",
+        "P-03",
+        "P-04",
+        "P-05",
+        "P-06"
+      ],
+      "hypotheses": [
+        {
+          "evidence_ids": [
+            "P-02",
+            "P-03",
+            "P-06"
+          ],
+          "text": "Possible: an authorized user or administrator created RULE-42 after the sign-in; the available record does not establish the actor or approval for that rule."
+        },
+        {
+          "evidence_ids": [
+            "P-02",
+            "P-03",
+            "P-04"
+          ],
+          "text": "Possible: an unauthorized actor created RULE-42 after the sign-in; the sequence and N1 report warrant investigation but identify neither actor nor intent."
+        }
+      ],
+      "next_queries": [
+        {
+          "reason": "Check RULE-42 ownership and recover the missing audit page.",
+          "site_id": "sitio-dos",
+          "tool": "read_mail"
+        },
+        {
+          "reason": "Check whether CHG-02 included acct-02 and RULE-42.",
+          "site_id": "sitio-dos",
+          "tool": "read_change"
+        }
+      ],
+      "questions": [
+        "Can an authenticated owner and change approver confirm RULE-42 for acct-02?",
+        "Can the missing mail audit page be recovered before assessing other message activity?"
+      ],
+      "site_id": "sitio-dos"
+    },
+    "corrected_proposal_sha256": "edb7e574e87cec9932eda33ccffd327737b5c0cc6a0bc2de359a260bb20ad429",
+    "finding": "cited_and_limited",
+    "original_proposal_sha256": "7154c0343ffa233ba2b5209d1e9f167a7ed9faa4d58a7352627ffabc18d74e7e",
+    "reason": "Editorial simulation: same actor unproved; intent unproved; source partial",
+    "receipt_sha256": "d81e0226085756a864cbcff9b3598ae406f14c03149fe8131888e707bdaa2e9c",
+    "reviewer": "L1-B",
+    "simulation": true,
+    "stage": "review",
+    "status": "approved_for_handoff",
+    "triage_seq": 6,
+    "triage_sha256": "72f2828a7ab789e7987df12ab15020103e504444af1fe49dd98696f572128af4",
+    "version": 2
+  },
+  "handoff": {
+    "ack_version": 2,
+    "corrected_proposal_sha256": "edb7e574e87cec9932eda33ccffd327737b5c0cc6a0bc2de359a260bb20ad429",
+    "l1": "L1-B",
+    "l2": "L2-A",
+    "n1": "N1-P02",
+    "package_version": 2,
+    "receipt_sha256": "c6bb8c0a99a6b7439d5d76000be4ede227ea0653ba29c9a77cc056477ee87c36",
+    "review_seq": 7,
+    "review_sha256": "d81e0226085756a864cbcff9b3598ae406f14c03149fe8131888e707bdaa2e9c",
+    "source_gap": [
+      "p2"
+    ],
+    "stage": "handoff",
+    "status": "acknowledged",
+    "triage_seq": 6,
+    "triage_sha256": "72f2828a7ab789e7987df12ab15020103e504444af1fe49dd98696f572128af4"
+  }
+}

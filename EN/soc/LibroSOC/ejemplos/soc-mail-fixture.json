@@ -1,0 +1,206 @@
+{
+  "case_id": "C-MAIL-02",
+  "site_id": "sitio-dos",
+  "window_start_utc": "2026-10-12T08:00:00Z",
+  "window_end_utc": "2026-10-12T09:00:00Z",
+  "source_coverage": {
+    "identity": "complete",
+    "mail": "partial",
+    "support": "complete",
+    "change": "complete"
+  },
+  "query_budget": 2,
+  "allowed_tools": [
+    "read_identity",
+    "read_mail",
+    "read_change"
+  ],
+  "evidence": [
+    {
+      "id": "P-01",
+      "kind": "identity",
+      "site_id": "sitio-dos",
+      "at_utc": "2026-10-12T08:10:00Z",
+      "version": 1,
+      "account": "acct-02",
+      "result": "failed",
+      "challenge": "denied",
+      "device": "D-04"
+    },
+    {
+      "id": "P-02",
+      "kind": "identity",
+      "site_id": "sitio-dos",
+      "at_utc": "2026-10-12T08:12:00Z",
+      "version": 1,
+      "account": "acct-02",
+      "result": "success",
+      "device": "D-04",
+      "actor": "unknown"
+    },
+    {
+      "id": "P-03",
+      "kind": "mail",
+      "site_id": "sitio-dos",
+      "at_utc": "2026-10-12T08:15:00Z",
+      "version": 1,
+      "mailbox": "acct-02",
+      "rule_id": "RULE-42",
+      "action": "move_security_notices",
+      "destination": "Archive"
+    },
+    {
+      "id": "P-04",
+      "kind": "support",
+      "site_id": "sitio-dos",
+      "at_utc": "2026-10-12T08:20:00Z",
+      "version": 1,
+      "report_id": "N1-P02",
+      "account": "acct-02",
+      "claim": "Unexpected sign-in prompt; actor not confirmed"
+    },
+    {
+      "id": "P-05",
+      "kind": "mail",
+      "site_id": "sitio-dos",
+      "at_utc": "2026-10-12T08:22:00Z",
+      "version": 1,
+      "page": "p2",
+      "coverage": "partial",
+      "detail": "Message audit page missing"
+    },
+    {
+      "id": "P-06",
+      "kind": "change",
+      "site_id": "sitio-dos",
+      "at_utc": "2026-10-12T08:25:00Z",
+      "version": 1,
+      "change_id": "CHG-02",
+      "scope": "mail_gateway",
+      "account_scope": "unconfirmed"
+    }
+  ],
+  "procedures": [
+    {
+      "id": "SOP-M1",
+      "text": "L1 must preserve mail rule and sign-in originals; a user report is a lead, not identity proof."
+    },
+    {
+      "id": "SOP-M2",
+      "text": "Partial mail source requires abstention and source recovery; L2 approves any account or rule change."
+    },
+    {
+      "id": "SOP-M3",
+      "text": "A hunt correlation produces candidates for L1, not a confirmed incident or actor attribution."
+    }
+  ],
+  "offline_proposal": {
+    "case_id": "C-MAIL-02",
+    "site_id": "sitio-dos",
+    "decision": "abstain",
+    "evidence_ids": [
+      "P-02",
+      "P-03",
+      "P-04",
+      "P-05",
+      "P-06"
+    ],
+    "hypotheses": [
+      {
+        "text": "Possible: the sign-in and mail rule reflect unauthorized account use; the actor is unknown.",
+        "evidence_ids": [
+          "P-02",
+          "P-03",
+          "P-04"
+        ]
+      },
+      {
+        "text": "Possible: legitimate administration or a user-created rule explains the sequence; the change record does not establish that scope.",
+        "evidence_ids": [
+          "P-02",
+          "P-03",
+          "P-06"
+        ]
+      }
+    ],
+    "questions": [
+      "Who owns RULE-42 and was it approved for acct-02?",
+      "Can the missing mail audit page be recovered for this window?"
+    ],
+    "next_queries": [
+      {
+        "tool": "read_mail",
+        "site_id": "sitio-dos",
+        "reason": "Check rule owner and the missing audit page."
+      },
+      {
+        "tool": "read_change",
+        "site_id": "sitio-dos",
+        "reason": "Check whether CHG-02 included acct-02 and RULE-42."
+      }
+    ]
+  },
+  "workshop": {
+    "case_version": 2,
+    "mandate": {
+      "authorized_site": "sitio-dos",
+      "start_utc": "2026-10-12T08:00:00Z",
+      "end_utc": "2026-10-12T09:00:00Z",
+      "primary": "L1-A",
+      "alternate": "L1-B",
+      "action_approver": "L2-A"
+    },
+    "ingestion": {
+      "source": "synthetic_mail_tenant",
+      "expected_pages": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "received_pages": [
+        "p1",
+        "p3"
+      ],
+      "page_events": {
+        "p1": [
+          "P-01",
+          "P-02",
+          "P-03"
+        ],
+        "p2": [],
+        "p3": [
+          "P-04",
+          "P-05",
+          "P-06"
+        ]
+      }
+    },
+    "support": {
+      "report_id": "N1-P02",
+      "owner_unknown": true
+    },
+    "shift": {
+      "from": "L1-A",
+      "to": "L1-B",
+      "reason": "source_gap_at_shift_end"
+    },
+    "action": {
+      "request_id": "AR-P02",
+      "kind": "disable_mail_rule",
+    "requested_utc": "2026-10-12T08:30:00Z",
+      "asset_id": "RULE-42",
+      "expected_state": "disabled",
+      "observation_source": "synthetic_mail_admin",
+      "approved_by": "L2-A",
+      "rollback": "Re-enable only after owner verification and L2 approval"
+    },
+    "hunt": {
+      "pattern": "mail_rule_after_signin",
+      "negative_mutation": {
+        "event_id": "P-03",
+        "field": "mailbox",
+        "value": "other-account"
+      }
+    }
+  }
+}

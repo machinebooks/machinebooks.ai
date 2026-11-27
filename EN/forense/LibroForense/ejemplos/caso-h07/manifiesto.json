@@ -1,0 +1,17 @@
+{
+  "case_id": "H-07",
+  "nature": "synthetic_binary_educational",
+  "source_id": "H07-01",
+  "file": "captura.bin",
+  "size_bytes": 512,
+  "sha256": "7158353c2aea756ace68b98ad9bdb1f8675ed6c5d95c4def37ef2e1071b961fb",
+  "hash_algorithm": "SHA-256",
+  "format": "Flujo inventado H07TOY01 de 512 bytes, no imagen de disco ni captura de RAM",
+  "record_layout": "H07R (4 bytes), longitud (1 byte, de 1 a 64), carga ASCII, CRC32 little-endian (4 bytes)",
+  "expected": [
+    "Registro aceptado en offset 64: texto de proceso",
+    "Registro aceptado en offset 192: texto de tarea",
+    "Registro rechazado en offset 320: CRC32 no coincide"
+  ],
+  "limits": "El CRC32 detecta esta alteración didáctica, pero no autentica origen ni protege frente a manipulación intencional. Un texto carved no prueba ejecución, identidad humana, red real o completitud de una adquisición. El registro rechazado no se interpreta como conexión observada."
+}

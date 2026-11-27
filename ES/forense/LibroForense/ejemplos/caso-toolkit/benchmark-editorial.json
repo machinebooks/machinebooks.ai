@@ -1,0 +1,43 @@
+{
+  "python": "3.11.6",
+  "sqlite": "3.42.0",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "rows": 30000,
+  "repeats": 7,
+  "rows_returned": 200,
+  "exact_match": true,
+  "database_setup_ns": 96480200,
+  "python_scan": {
+    "samples_ns": [
+      3671400,
+      3089300,
+      3412600,
+      3206100,
+      2031900,
+      3725900,
+      1993700
+    ],
+    "median_ns": 3206100
+  },
+  "sqlite_indexed": {
+    "samples_ns": [
+      353700,
+      193600,
+      187600,
+      293700,
+      505200,
+      294300,
+      282500
+    ],
+    "median_ns": 293700
+  },
+  "query_plan": [
+    [
+      4,
+      0,
+      0,
+      "SEARCH events USING INDEX by_actor_action_time (actor=? AND action=?)"
+    ]
+  ],
+  "scope": "warm query only; no model or human time measured"
+}

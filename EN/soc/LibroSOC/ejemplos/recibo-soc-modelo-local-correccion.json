@@ -1,0 +1,83 @@
+{
+  "backend": "llm",
+  "candidate_ids": [
+    "E-01",
+    "E-02",
+    "E-03",
+    "E-04",
+    "E-05",
+    "E-06"
+  ],
+  "case_id": "C-IA-01",
+  "endpoint_host": "127.0.0.1:1234",
+  "errors": [],
+  "input_sha256": "f78ca16cc5cdb85e00cdaadd1ca68ece67ca2f1ddc89edc9e2a978d546083731",
+  "max_tokens": 1400,
+  "model_id": "books-ai-qa",
+  "proposal": {
+    "case_id": "C-IA-01",
+    "decision": "abstain",
+    "evidence_ids": [
+      "E-01",
+      "E-02",
+      "E-03",
+      "E-04",
+      "E-05",
+      "E-06"
+    ],
+    "hypotheses": [
+      {
+        "evidence_ids": [
+          "E-01",
+          "E-02",
+          "E-03",
+          "E-06"
+        ],
+        "text": "Possible: Unauthorized activity occurred on E-7 following a successful sign-in by service account A, potentially indicating credential misuse or compromise, given the report of unrecognized sign-in."
+      },
+      {
+        "evidence_ids": [
+          "E-02",
+          "E-03",
+          "E-04"
+        ],
+        "text": "Possible: The observed activity is part of a legitimate but undocumented administrative task or a false positive, where the process label artifact is benign and the sign-in was authorized but miscommunicated."
+      }
+    ],
+    "next_queries": [
+      {
+        "reason": "Verify if additional context exists for account A's failures and success to establish baseline behavior and authorization.",
+        "site_id": "sitio-uno",
+        "tool": "read_identity"
+      },
+      {
+        "reason": "Investigate the specific administrative tool execution on E-7 and check for other suspicious activities during the window.",
+        "site_id": "sitio-uno",
+        "tool": "read_endpoint"
+      }
+    ],
+    "questions": [
+      "Can the account owner confirm if the sign-in from E-7 at 07:38 was authorized?",
+      "What is the baseline failure rate for account A to determine if three failed attempts are anomalous?",
+      "What specific administrative tool was executed on E-7 and was it expected during the maintenance window?",
+      "Why is the network data partial, and can the missing connection logs be recovered to rule out lateral movement?"
+    ],
+    "site_id": "sitio-uno"
+  },
+  "proposal_sha256": "19cea4f797c37fe93650858f590cedc388ebcbbc3ff347e294b2b228963a68a1",
+  "proposed_queries": 2,
+  "query_budget": 2,
+  "reasoning_effort": "none",
+  "retrieved_procedures": [
+    "SOP-01",
+    "SOP-02"
+  ],
+  "source_coverage": {
+    "endpoint": "complete",
+    "identity": "complete",
+    "network": "partial"
+  },
+  "status": "awaiting_l1_review",
+  "system_sha256": "4e36b1f49476225421daba91297add29e999a6cccd623a56251512c6c9531cb7",
+  "task": "triage"
+}

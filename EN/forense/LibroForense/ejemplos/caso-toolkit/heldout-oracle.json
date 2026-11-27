@@ -1,0 +1,9 @@
+{
+  "accepted_ids": ["T91", "T92", "T93", "T94"],
+  "rejected": [
+    {"line": 5, "reason": "unknown_action"},
+    {"line": 6, "reason": "trailing_escape"}
+  ],
+  "timeline": ["T91", "T92", "T93", "T94"],
+  "completed": [["T93", "2026-11-01T06:15:00Z", "export_completed", "a|b", 3]]
+}

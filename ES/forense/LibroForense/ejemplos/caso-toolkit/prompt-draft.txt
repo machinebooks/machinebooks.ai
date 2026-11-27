@@ -1,0 +1,6 @@
+Build a first draft of normalize(text) for a small forensic teaching log.
+Return Python source with only imports, constants and normalize; no command execution, files, network, evaluation or side effects.
+Each line has id|time|actor|action|object. Use str.split('|') to keep the first draft simple. Keep the timestamp string as supplied. Assume exactly five fields. Return a dict with physical_lines, accepted and rejected. Accepted rows have id,time,actor,action,object,line (1-based). Rejected rows have line and reason. Do not infer human identity or transfer from events. This is an incomplete analyst specification, not a production parser.
+Two example lines:
+T02|2026-06-04T08:00:01Z|ana|export_requested|case17
+T04|2026-06-04T08:00:03Z|ana|export_completed|case17

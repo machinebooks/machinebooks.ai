@@ -1,0 +1,109 @@
+{
+  "code_sha256": "c549e8fe4a2bcd85ca7d5e48ed364125e21857ddd9c2ed93a22659b57a704db4",
+  "manual_and_ast_review": "function only; no imports, eval, exec, file or network effects",
+  "checks": [
+    {
+      "case": "claims-mail",
+      "expected_passed": 4,
+      "actual": {
+        "passed": 4,
+        "total": 4,
+        "all_supported": true,
+        "results": [
+          {
+            "id": "I-001",
+            "passed": true,
+            "reason": "Claim verified"
+          },
+          {
+            "id": "M-001",
+            "passed": true,
+            "reason": "Claim verified"
+          },
+          {
+            "id": "C-001",
+            "passed": true,
+            "reason": "Claim verified"
+          },
+          {
+            "id": "V-002",
+            "passed": true,
+            "reason": "Claim verified"
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "claims-mail-negative",
+      "expected_passed": 0,
+      "actual": {
+        "passed": 0,
+        "total": 5,
+        "all_supported": false,
+        "results": [
+          {
+            "id": "C-001",
+            "passed": false,
+            "reason": "Value or type mismatch"
+          },
+          {
+            "id": "V-002",
+            "passed": false,
+            "reason": "Value or type mismatch"
+          },
+          {
+            "id": "B-C-001",
+            "passed": false,
+            "reason": "Evidence ID not found in receipt"
+          },
+          {
+            "id": "M-001",
+            "passed": false,
+            "reason": "Field path not found in evidence"
+          },
+          {
+            "id": "I-001",
+            "passed": false,
+            "reason": "Value or type mismatch"
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "non_scalar",
+      "expected_passed": 0,
+      "actual": {
+        "passed": 1,
+        "total": 1,
+        "all_supported": true,
+        "results": [
+          {
+            "id": "I-001",
+            "passed": true,
+            "reason": "Claim verified"
+          }
+        ]
+      },
+      "passed": false
+    },
+    {
+      "case": "empty_path",
+      "expected_passed": 0,
+      "actual": {
+        "passed": 1,
+        "total": 1,
+        "all_supported": true,
+        "results": [
+          {
+            "id": "I-001",
+            "passed": true,
+            "reason": "Claim verified"
+          }
+        ]
+      },
+      "passed": false
+    }
+  ]
+}

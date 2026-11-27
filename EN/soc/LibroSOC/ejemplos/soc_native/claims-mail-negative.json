@@ -1,0 +1,7 @@
+[
+  {"id":"C-001","path":["details","forward_rule_authorized"],"equals":true},
+  {"id":"V-002","path":["details","complete"],"equals":true},
+  {"id":"B-C-001","path":["details","approved"],"equals":true},
+  {"id":"M-001","path":["details","malware_absent"],"equals":true},
+  {"id":"I-001","path":["details","known_device"],"equals":0}
+]

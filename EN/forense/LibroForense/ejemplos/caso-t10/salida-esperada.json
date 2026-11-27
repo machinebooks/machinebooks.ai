@@ -1,0 +1,17 @@
+{
+  "case_id": "T-10",
+  "certain_before": [
+    ["T10-A", "T10-C"],
+    ["T10-A", "T10-D"],
+    ["T10-B", "T10-C"],
+    ["T10-D", "T10-C"]
+  ],
+  "unresolved_pairs": [
+    ["T10-A", "T10-B"],
+    ["T10-B", "T10-D"]
+  ],
+  "ingestion_order": ["T10-A", "T10-B", "T10-C", "T10-D"],
+  "ingestion_order_conflicts": [
+    ["T10-D", "T10-C"]
+  ]
+}

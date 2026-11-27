@@ -1,0 +1,238 @@
+{
+  "revision": "R7",
+  "source_archive_sha256": "42f7e4a9d5f80f14c8b7b05692766415765021445437e6c7fd33021e8d584721",
+  "files": [
+    {
+      "path": "LibroSOC/ejemplos/auditar_turno.py",
+      "sha256": "4ae109d0b90f3c60a75d1f437c96bdf8e31cfe5723a4417d6a99b5290b3bc16a"
+    },
+    {
+      "path": "LibroSOC/ejemplos/evaluar_hunting.py",
+      "sha256": "c3c404ea37291295944b00213cca8a506fd9a705f57ce776f4217d2263b7eaf8"
+    },
+    {
+      "path": "LibroSOC/ejemplos/evaluar_ingesta.py",
+      "sha256": "248d11f95147b392e7b22a87a06851454514647e496721b5ea37cd01313a870a"
+    },
+    {
+      "path": "LibroSOC/ejemplos/federacion-ficticia.json",
+      "sha256": "44ceaf91421a54cac80c48c3e1e48ac4ddaa212089ebea0a19939849508b56b8"
+    },
+    {
+      "path": "LibroSOC/ejemplos/hunting-ficticio.json",
+      "sha256": "32887bd125d2ec8068b7801e2e16aa81b0d9134cb89e84b0059f1ed74ee0fe82"
+    },
+    {
+      "path": "LibroSOC/ejemplos/ingesta-paginada.json",
+      "sha256": "70d0c3299728be84e82edb07079cafa2decbaece3376a7bb105b5ef8c5aaecc4"
+    },
+    {
+      "path": "LibroSOC/ejemplos/laboratorio-integrado.json",
+      "sha256": "2e058471d1a4d2ce8dafe6b691c26c8c61e42a362a82e4b8102f5becc96a96c7"
+    },
+    {
+      "path": "LibroSOC/ejemplos/local-ficticio.txt",
+      "sha256": "1b85f31ce3be3644f55299d33415bc3396be45014e2c69352114a8e336e216ce"
+    },
+    {
+      "path": "LibroSOC/ejemplos/origen-ficticio.txt",
+      "sha256": "0779dba2c057e457ccb51b8972393caa7936b2602c25031966e07bc479631a02"
+    },
+    {
+      "path": "LibroSOC/ejemplos/recibo-hunt-modelo-local-revisado.json",
+      "sha256": "e0a16869403f1d6ff56d93640ec7ad1478aeb833314da145297a1adbb31469c8"
+    },
+    {
+      "path": "LibroSOC/ejemplos/recibo-hunt-modelo-local.json",
+      "sha256": "8203867c26d057534bb52196c246478f75595ca6722eb5e481883c1195e834cd"
+    },
+    {
+      "path": "LibroSOC/ejemplos/recibo-soc-mail-control.json",
+      "sha256": "16d5b6f5015fb76d378c90427df679d67be727c728be12344e64a055e54a2789"
+    },
+    {
+      "path": "LibroSOC/ejemplos/recibo-soc-mail-flujo.json",
+      "sha256": "cf727b974e3ccfe84548a0f2409876b2717b2a719a4349804120a489b3fb584c"
+    },
+    {
+      "path": "LibroSOC/ejemplos/recibo-soc-mail-modelo-local-revisado.json",
+      "sha256": "238b4373b26e2cb928ed0994206dc9c90f24620eae17dfa836bc2d0355460ad0"
+    },
+    {
+      "path": "LibroSOC/ejemplos/recibo-soc-mail-modelo-local.json",
+      "sha256": "4b17a3aa3c461afc5b4c9720e5a5ac6b572a5b1fb739e9e5195ee6e0c940c98a"
+    },
+    {
+      "path": "LibroSOC/ejemplos/recibo-soc-mail-next-read-aplicado.json",
+      "sha256": "066fa4c8f66358979f38eeff740f1cef270f21e086bb625ac4aae27611df7445"
+    },
+    {
+      "path": "LibroSOC/ejemplos/recibo-soc-mail-next-read-baseline.json",
+      "sha256": "a2b260594467aa74b70f13605c64202d3a28135ec4b302e455c28b743608c58c"
+    },
+    {
+      "path": "LibroSOC/ejemplos/recibo-soc-mail-next-read-intentos.json",
+      "sha256": "707aa98a26394e1df9836a0d4deb8b94705c3b1dcf218fe453a53f57993d5df4"
+    },
+    {
+      "path": "LibroSOC/ejemplos/recibo-soc-mail-next-read-raw-revised.json",
+      "sha256": "07afcc7215c79072553b7120dddffc0844d0a3f0cf9ff36b8814f46fb3c10231"
+    },
+    {
+      "path": "LibroSOC/ejemplos/recibo-soc-mail-next-read-raw-third.json",
+      "sha256": "536f407356cabace1c480e2d6db0555136a907f0b1024a979474a10cb9ff8f83"
+    },
+    {
+      "path": "LibroSOC/ejemplos/recibo-soc-mail-next-read-raw.json",
+      "sha256": "d95497ba182b5be39299cb0bae41f4515a08354fa0e2296e06836d784c703b53"
+    },
+    {
+      "path": "LibroSOC/ejemplos/recibo-soc-mail-revision-editorial-simulada.json",
+      "sha256": "8e1b35bf58a569ea6216c64805b3ff647ac8edbd953fa3adbb4c03afa4c87318"
+    },
+    {
+      "path": "LibroSOC/ejemplos/recibo-soc-modelo-local-correccion.json",
+      "sha256": "69472e7cef6bd11a992e36dd58db8fffcefb76e078f6adbf2a57de32c63678b1"
+    },
+    {
+      "path": "LibroSOC/ejemplos/recibo-soc-modelo-local-revisado.json",
+      "sha256": "38a8279adc46dd5e035d8f46003e1417ba59c64368db447ed760ecf6f8351c0e"
+    },
+    {
+      "path": "LibroSOC/ejemplos/recibo-soc-modelo-local.json",
+      "sha256": "3ceff5272c0b8969d5b96d0624bb5fb6a29d3d3cb6460d24e08a70e08c3d7f56"
+    },
+    {
+      "path": "LibroSOC/ejemplos/recibo-soc-revision-editorial-simulada.json",
+      "sha256": "d30ac63fee18b185446c1700d5dd475faabcb772eb42cc1898f1651860de9930"
+    },
+    {
+      "path": "LibroSOC/ejemplos/reconciliar_ventana.py",
+      "sha256": "e43d2be383bb9b73a3736661e0168e990fcb4c48c1e707ef60f9ff448f3833b8"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc-ai-fixture.json",
+      "sha256": "0f01362b368c1fd4e76e4b1d342a447e299628d851003b2e22bf2df83c1c1ead"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc-effect-observed.json",
+      "sha256": "b94772bb154ef46c417bfab5b7e876139715221267ad2c5e6b42b430b370d9ac"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc-mail-fixture.json",
+      "sha256": "edcf25233ca87a2e5eff4df7a303d2d5e324b6d54bb4428099857763db79699f"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc-mail-modelo-correccion-editorial.json",
+      "sha256": "657b75f19a6d73635bfb17ef729b077341914792ad83918d2410c09d366e5976"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc-mail-next-read-results.json",
+      "sha256": "40d38fc9fb81b42a3a157770038a1f3a2a3a8ff3ae299bac61c786966cab832e"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc-mail-observed.json",
+      "sha256": "ced7580d3f7177547f600f4d408e480bc4841635529d2a59b0cc8ac66ae952e3"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc-mail-reviewed.json",
+      "sha256": "1fefce18d27c6703e26ebb92b737546f3d5aea8762a628dcfa2c90dba819acc8"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc-modelo-correccion-l1.json",
+      "sha256": "73b19374125e09c4eb5908c76ba7a21bb2adfb456283022c74c6712ffe851b7c"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc-offline-reviewed.json",
+      "sha256": "0816df59df83c0f81acb3a6987bd36059470f3e1b772dcf87948bb380d6917c1"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc_ai_lab.py",
+      "sha256": "ff512f02c7cbd3361b848316ec7d66602feb25b1e154064e0facbd776321b5c0"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc_ai_minimo.py",
+      "sha256": "3c0ce15afafe6f27d30b9cb5daa21549ac226cfde11d5e42b1e7faf61056252b"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc_mail_next_read.py",
+      "sha256": "83de6262efac3cc45d2efa3c3b66acf369ea1837e1151d52adacb4d8a9254fa1"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc_native/claims-mail-negative.json",
+      "sha256": "e6112e4e650912e74d5a3873f543d36a1a8c919e3c738aef1fe69c291ce60644"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc_native/claims-mail.json",
+      "sha256": "9986a3245337892fb7fe9a94e039579499c8ae06bb7b87b2026b72042093c739"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc_native/generacion/validation-corrected.json",
+      "sha256": "df1381c7bd1ed54ccc6acb93dc97a648f982b5a5cd206f3c70be9fa5504ab5da"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc_native/generacion/validation-draft.json",
+      "sha256": "0aa45459c867395a4b6cc5bc1234dc9e16b4b55efb380a221db9c86eb70e1a04"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc_native/generacion/verify_generated.py",
+      "sha256": "c549e8fe4a2bcd85ca7d5e48ed364125e21857ddd9c2ed93a22659b57a704db4"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc_native/generacion/verify_generated_corrected.py",
+      "sha256": "80d4fbe8af5390954473b6d6f6c239ff2255a5421025db08151e3682b4e42090"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc_native/README.md",
+      "sha256": "f76a62e0acc0047982f76dbf5012f6e8f4f3a442b79b963a29ce9720b8b20180"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc_native/soc_assisted.py",
+      "sha256": "cefdb2b05246348500a34f79de4dcd23131842a65af666e7d1d14a75f6766bae"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc_native/soc_native.py",
+      "sha256": "82470f573f2613278a647dafc42fa9b7ec99498fb604dc7fdea8a4db32620459"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc_native/test_soc_native.py",
+      "sha256": "0560c517c9297f643aa75af1b637eb01a78ea81e524d811125de6f112de53665"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc_native/test_verification.py",
+      "sha256": "dc934631b3ae501d58699ce19aa82dd6f5be4069ec8272532a97f2cf440307ea"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc_native/verify_claims.py",
+      "sha256": "6a4a44385b0bd1b68a84dfb66d693c97341f79ff5eebabe0549fb9a56e8fa150"
+    },
+    {
+      "path": "LibroSOC/ejemplos/soc_taller.py",
+      "sha256": "c3645690c7b7f8b4f60e3279d1bec66a24576915e72524f692651744287c96b8"
+    },
+    {
+      "path": "LibroSOC/ejemplos/test_soc_ai_lab.py",
+      "sha256": "fbd654d4bb424b0bd5ebe0f19f1cdcd19455b40b1f2f4e473836422643bc4091"
+    },
+    {
+      "path": "LibroSOC/ejemplos/test_soc_mail_next_read.py",
+      "sha256": "75715f91b8501e8a0ea083ccaee121011177f0558181eca0c3201274c04991fa"
+    },
+    {
+      "path": "LibroSOC/ejemplos/test_soc_taller.py",
+      "sha256": "00e695a8846ab59484e3a8df6e2b0b108432ce5b8d3f136d48f338ed4d1f6686"
+    },
+    {
+      "path": "LibroSOC/ejemplos/turno-ficticio.json",
+      "sha256": "8ec3236787b30539ae69bbf7a836df46a6ccc3319e378c3ad0f5bd8fddc274b6"
+    },
+    {
+      "path": "LibroSOC/ejemplos/verificar_federacion.py",
+      "sha256": "3afa02338e3888117eaf6db1848f0fa20df74696ea43c2f3e9e5298bf923e18c"
+    },
+    {
+      "path": "LibroSOC/ejemplos/verificar_laboratorio.py",
+      "sha256": "25d6e43baaa889be82e64804e1ac7f5d01bdba7f45e90ec8bdd3aa3292282118"
+    }
+  ]
+}

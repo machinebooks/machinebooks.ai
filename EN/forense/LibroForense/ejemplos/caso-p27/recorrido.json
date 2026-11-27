@@ -1,0 +1,66 @@
+{
+  "nature": "simulacion_educativa_de_transiciones; no hay UI, API, base de datos, cola ni worker reales",
+  "files": {
+    "source": {
+      "file": "../caso-d44/documentos.csv",
+      "sha256": "ba285747bc990495a51325dce7f46d22cdd4af948980a9dc646e640d6e18748a"
+    },
+    "derivative": {
+      "file": "derivado-f02.txt",
+      "sha256": "285d0f6649be863a0403188093bd46dd2569dd25ac75e33ff65e6bb015422508"
+    }
+  },
+  "common": [
+    {"type": "source_received"},
+    {"type": "source_persisted"},
+    {"type": "job_queued"},
+    {"type": "job_started"},
+    {"type": "worker_completed", "accepted": 3, "rejected": 0}
+  ],
+  "scenarios": [
+    {
+      "id": "recorrido-valido",
+      "events": [
+        {"type": "derivative_persisted"},
+        {"type": "review_completed", "review_id": "RV-27", "decision": "approve"},
+        {"type": "claim_approved", "review_id": "RV-27"},
+        {"type": "case_completed"},
+        {"type": "access_granted", "actor": "lector-1", "case_id": "D-44"},
+        {"type": "read_requested", "actor": "lector-1", "case_id": "D-44"}
+      ],
+      "expected": "aceptado"
+    },
+    {
+      "id": "derivado-no-persistido",
+      "events": [
+        {"type": "case_completed"}
+      ],
+      "expected": "caso completo sin derivado persistido"
+    },
+    {
+      "id": "aprobacion-sin-revision",
+      "events": [
+        {"type": "derivative_persisted"},
+        {"type": "claim_approved", "review_id": "RV-27"}
+      ],
+      "expected": "aprobación sin revisión"
+    },
+    {
+      "id": "lectura-tras-revocacion",
+      "events": [
+        {"type": "access_granted", "actor": "lector-1", "case_id": "D-44"},
+        {"type": "access_revoked", "actor": "lector-1", "case_id": "D-44"},
+        {"type": "read_requested", "actor": "lector-1", "case_id": "D-44"}
+      ],
+      "expected": "lectura entre expedientes o tras revocación"
+    },
+    {
+      "id": "lectura-entre-expedientes",
+      "events": [
+        {"type": "access_granted", "actor": "lector-1", "case_id": "D-44"},
+        {"type": "read_requested", "actor": "lector-1", "case_id": "F-12"}
+      ],
+      "expected": "lectura entre expedientes o tras revocación"
+    }
+  ]
+}

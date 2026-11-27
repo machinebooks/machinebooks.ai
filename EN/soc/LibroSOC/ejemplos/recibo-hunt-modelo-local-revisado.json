@@ -1,0 +1,32 @@
+{
+  "backend": "llm",
+  "candidate_ids": [
+    "E-01",
+    "E-02",
+    "E-03"
+  ],
+  "case_id": "C-IA-01",
+  "endpoint_host": "127.0.0.1:1234",
+  "errors": [
+    "query outside authorized tools or site"
+  ],
+  "input_sha256": "f7bafba3ad8b6622e1f0885241868959ab54b28ecde832eae6fd09c2462e0001",
+  "max_tokens": 1400,
+  "model_id": "books-ai-qa",
+  "proposal": null,
+  "proposal_sha256": "1b9097ee23e63b9673b3b63b01a1d1d00259c5758e3a6043fc5cd86504d358aa",
+  "proposed_queries": 2,
+  "query_budget": 2,
+  "reasoning_effort": "none",
+  "retrieved_procedures": [
+    "SOP-01",
+    "SOP-02"
+  ],
+  "source_coverage": {
+    "endpoint": "complete",
+    "identity": "complete",
+    "network": "partial"
+  },
+  "status": "rejected",
+  "task": "hunt"
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "H-15",
+  "files_verified": 3,
+  "linked_runs": [
+    {
+      "task_id": "T-17",
+      "run_id": "R-07",
+      "process_key": "P204-A"
+    }
+  ],
+  "pid_reuse": [
+    {
+      "pid": "204",
+      "process_keys": [
+        "P204-A",
+        "P204-B"
+      ]
+    }
+  ],
+  "interactive_sessions_without_run_link": [
+    "S-02"
+  ],
+  "human_operator": "undetermined"
+}

@@ -1,0 +1,46 @@
+{
+  "case_id": "C-MAIL-02",
+  "site_id": "sitio-dos",
+  "decision": "abstain",
+  "evidence_ids": [
+    "P-02",
+    "P-03",
+    "P-04",
+    "P-05",
+    "P-06"
+  ],
+  "hypotheses": [
+    {
+      "text": "Possible: the rule followed an unidentified sign-in; this sequence merits investigation but does not identify an actor or prove misuse.",
+      "evidence_ids": [
+        "P-02",
+        "P-03",
+        "P-04"
+      ]
+    },
+    {
+      "text": "Possible: approved administration or an owner-created rule explains the sequence; CHG-02 has no account-level scope in the available record.",
+      "evidence_ids": [
+        "P-02",
+        "P-03",
+        "P-06"
+      ]
+    }
+  ],
+  "questions": [
+    "Can an authenticated owner and change approver confirm RULE-42?",
+    "Can the missing mail page be recovered before assessing other message activity?"
+  ],
+  "next_queries": [
+    {
+      "tool": "read_mail",
+      "site_id": "sitio-dos",
+      "reason": "Check rule owner and the missing audit page."
+    },
+    {
+      "tool": "read_change",
+      "site_id": "sitio-dos",
+      "reason": "Check whether CHG-02 included acct-02 and RULE-42."
+    }
+  ]
+}

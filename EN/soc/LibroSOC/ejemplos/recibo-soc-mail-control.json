@@ -1,0 +1,80 @@
+{
+  "backend": "offline",
+  "candidate_ids": [
+    "P-01",
+    "P-02",
+    "P-03",
+    "P-04",
+    "P-05",
+    "P-06"
+  ],
+  "case_id": "C-MAIL-02",
+  "endpoint_host": null,
+  "errors": [],
+  "input_sha256": "074bb15d653361200d7f308b0d616342593bf0efb012d2ff73bc89de26aa8462",
+  "max_tokens": null,
+  "model_id": "offline-fixture-no-model",
+  "proposal": {
+    "case_id": "C-MAIL-02",
+    "decision": "abstain",
+    "evidence_ids": [
+      "P-02",
+      "P-03",
+      "P-04",
+      "P-05",
+      "P-06"
+    ],
+    "hypotheses": [
+      {
+        "evidence_ids": [
+          "P-02",
+          "P-03",
+          "P-04"
+        ],
+        "text": "Possible: the sign-in and mail rule reflect unauthorized account use; the actor is unknown."
+      },
+      {
+        "evidence_ids": [
+          "P-02",
+          "P-03",
+          "P-06"
+        ],
+        "text": "Possible: legitimate administration or a user-created rule explains the sequence; the change record does not establish that scope."
+      }
+    ],
+    "next_queries": [
+      {
+        "reason": "Check rule owner and the missing audit page.",
+        "site_id": "sitio-dos",
+        "tool": "read_mail"
+      },
+      {
+        "reason": "Check whether CHG-02 included acct-02 and RULE-42.",
+        "site_id": "sitio-dos",
+        "tool": "read_change"
+      }
+    ],
+    "questions": [
+      "Who owns RULE-42 and was it approved for acct-02?",
+      "Can the missing mail audit page be recovered for this window?"
+    ],
+    "site_id": "sitio-dos"
+  },
+  "proposal_sha256": "4f86ac048fd117a6f86727ded2d4b7d751f6cfa6129adca0546342e17036b4e2",
+  "proposed_queries": 2,
+  "query_budget": 2,
+  "reasoning_effort": null,
+  "retrieved_procedures": [
+    "SOP-M2",
+    "SOP-M1"
+  ],
+  "source_coverage": {
+    "change": "complete",
+    "identity": "complete",
+    "mail": "partial",
+    "support": "complete"
+  },
+  "status": "awaiting_l1_review",
+  "system_sha256": "f2c4ae7869cee1787eff5588f56455511a07c16281edff95053107f36e63ed70",
+  "task": "triage"
+}

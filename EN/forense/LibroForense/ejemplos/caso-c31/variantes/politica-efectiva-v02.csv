@@ -1,0 +1,4 @@
+event_id,time_utc,tenant,object_id,version,policy,effective_from_utc,effective_until_utc
+PV31-01,2026-06-05T10:01:08Z,A,obj-a31,v1,tenant_only,2026-06-05T10:01:08Z,2026-06-05T10:03:05Z
+PV31-02,2026-06-05T10:03:05Z,A,obj-a31,v1,anyone_with_link,2026-06-05T10:03:05Z,2026-06-05T10:03:40Z
+PV31-03,2026-06-05T10:03:40Z,A,obj-a31,v1,tenant_only,2026-06-05T10:03:40Z,2026-06-05T10:04:00Z

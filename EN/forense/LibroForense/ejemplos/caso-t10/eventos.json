@@ -1,0 +1,34 @@
+{
+  "case_id": "T-10",
+  "nature": "marcas temporales sintéticas con márgenes de incertidumbre inventados",
+  "events": [
+    {
+      "id": "T10-A",
+      "source": "gateway",
+      "recorded_at_utc": "2026-06-03T12:00:00Z",
+      "uncertainty_ms": 2000,
+      "ingested_at_utc": "2026-06-03T12:00:20Z"
+    },
+    {
+      "id": "T10-B",
+      "source": "cloud_log",
+      "recorded_at_utc": "2026-06-03T12:00:04Z",
+      "uncertainty_ms": 3000,
+      "ingested_at_utc": "2026-06-03T12:00:30Z"
+    },
+    {
+      "id": "T10-C",
+      "source": "server_journal",
+      "recorded_at_utc": "2026-06-03T12:00:10Z",
+      "uncertainty_ms": 1000,
+      "ingested_at_utc": "2026-06-03T12:00:40Z"
+    },
+    {
+      "id": "T10-D",
+      "source": "delayed_export",
+      "recorded_at_utc": "2026-06-03T12:00:05Z",
+      "uncertainty_ms": 1000,
+      "ingested_at_utc": "2026-06-03T12:02:00Z"
+    }
+  ]
+}

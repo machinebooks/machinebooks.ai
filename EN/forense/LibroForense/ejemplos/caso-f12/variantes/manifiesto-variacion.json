@@ -1,0 +1,27 @@
+{
+  "case_id": "F-12",
+  "variant_id": "F12-V02",
+  "nature": "ejercicio sintetico opcional de recepcion contradictoria; no modifica F12-04 ni el paquete principal",
+  "first_version": {
+    "source_id": "F12-04",
+    "file": "../orden-pago.csv",
+    "size_bytes": 131,
+    "sha256": "99496d0208cc1dd5a7c8c4b2281ca032a9eb9acd6822b1394776ecbfadd77ede",
+    "received_at": "2026-05-21T12:00:00Z",
+    "declared_by": "paquete educativo inicial"
+  },
+  "second_version": {
+    "source_id": "F12-V02",
+    "file": "orden-pago-version-b.csv",
+    "size_bytes": 133,
+    "sha256": "926c65d82e2966e31f4d04a7e834ebc0169294892f1f077017eced2146e8d6a6",
+    "received_at": "2026-05-22T09:00:00Z",
+    "declared_by": "tercero ficticio que afirma reemitir la exportacion"
+  },
+  "meaning_limits": [
+    "Los bytes y hashes distinguen dos entregas; no autentican al tercero ficticio.",
+    "cancelled es un valor declarado en la segunda version; falta diccionario y estado de liquidacion.",
+    "La segunda recepcion no sustituye ni corrige retrospectivamente la primera.",
+    "Las horas received_at son datos inventados del ejercicio, no prueba de una transferencia real."
+  ]
+}

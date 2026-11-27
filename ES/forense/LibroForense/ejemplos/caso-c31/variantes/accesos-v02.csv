@@ -1,0 +1,4 @@
+event_id,sequence,time_utc,tenant,object_id,version,auth_mode,action,response,body_bytes,object_sha256
+AV31-101,101,2026-06-05T10:03:20Z,A,obj-a31,v1,anonymous,read,200,77,f3cb55c918c464d737e1f56af21c4922406bc9ed98a84705a849fd5fc6af94b7
+AV31-102,102,2026-06-05T10:03:30Z,A,obj-a31,v1,authenticated,read,200,77,f3cb55c918c464d737e1f56af21c4922406bc9ed98a84705a849fd5fc6af94b7
+AV31-103,103,2026-06-05T10:03:50Z,A,obj-a31,v1,anonymous,read,403,0,f3cb55c918c464d737e1f56af21c4922406bc9ed98a84705a849fd5fc6af94b7

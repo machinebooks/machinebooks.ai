@@ -1,0 +1,47 @@
+{
+  "case_id": "D-44",
+  "nature": "synthetic_educational",
+  "hash_algorithm": "SHA-256",
+  "scope": "01:35–01:50 UTC del 2026-05-12; muestras filtradas, no registros exhaustivos",
+  "sources": [
+    {
+      "source_id": "F-01",
+      "file": "autenticacion.csv",
+      "size_bytes": 207,
+      "sha256": "415a2ee68cb4d6eb23a8a2e3826a9e603cdc7a2d353c59bb75b21231ca6080b2",
+      "event_ids": ["A-01", "A-02"],
+      "coverage": "Dos eventos sintéticos de autenticación; no identifica a persona operadora"
+    },
+    {
+      "source_id": "F-02",
+      "file": "documentos.csv",
+      "size_bytes": 239,
+      "sha256": "ba285747bc990495a51325dce7f46d22cdd4af948980a9dc646e640d6e18748a",
+      "event_ids": ["D-01", "D-02", "D-03"],
+      "coverage": "Tres eventos sintéticos filtrados; no incluye estado terminal de job-59"
+    },
+    {
+      "source_id": "F-03",
+      "file": "aviso.eml",
+      "size_bytes": 272,
+      "sha256": "6f9c92aa1d62cfaa90557f56cc52b5f86de80cc7dbcd766825d2ecb570b08f0a",
+      "event_ids": ["C-01"],
+      "coverage": "Aviso sintético derivado de la solicitud D-02; no confirma entrega"
+    }
+  ],
+  "identifier_rules": {
+    "F": "fuente recibida",
+    "A_D_C": "evento sintético de autenticación, documento o correo",
+    "T": "transformación o derivado",
+    "H": "afirmación o hipótesis revisable",
+    "R": "revisión",
+    "J": "trabajo de procesamiento didáctico"
+  },
+  "claims": [
+    {"id": "H-01", "text": "D-44 fue descargado", "status": "formulación descartada del informe por falta de soporte; hecho no refutado"},
+    {"id": "H-02", "text": "Se solicitó exportar D-44 mediante job-59", "status": "observada en F-02, sujeto a semántica declarada"},
+    {"id": "H-03", "text": "Se completó la exportación", "status": "pendiente; falta estado terminal"}
+  ],
+  "missing": ["Estado terminal de job-59", "Recibo de entrega", "Identificación de operador humano"],
+  "limitations": "Los digests verifican únicamente los bytes de estos archivos educativos. No acreditan adquisición, autenticidad externa, autoría o validez judicial."
+}

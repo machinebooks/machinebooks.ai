@@ -1,0 +1,29 @@
+{
+  "case_id": "H-15",
+  "nature": "eventos de host sintéticos para enseñanza; no son una imagen adquirida",
+  "files": [
+    {
+      "id": "H15-01",
+      "name": "procesos.csv",
+      "size_bytes": 376,
+      "sha256": "a1255f808196751c368662a3f2589129bc71065d65af90fdd451637021e0a662"
+    },
+    {
+      "id": "H15-02",
+      "name": "tareas.csv",
+      "size_bytes": 121,
+      "sha256": "64f08c8ead9eb2c65a3a175b1d708e2c02f2d5ccc3c411436cf20593478a35e1"
+    },
+    {
+      "id": "H15-03",
+      "name": "sesiones.csv",
+      "size_bytes": 157,
+      "sha256": "013ca81d784e1a9fe77d90599526da556f8bd458a0e6a140285c4936c36439f1"
+    }
+  ],
+  "limits": [
+    "No se adquirió un host real ni se verificaron ejecución de procesos o identidades.",
+    "La coincidencia de run_id es una regla del modelo inventado, no una propiedad universal de los registros de host.",
+    "No se identifican la persona operadora ni quien configuró la tarea."
+  ]
+}

@@ -1,0 +1,4 @@
+event_id,time_utc,tenant,request_id,object_id,state,object_sha256,size_bytes,scope
+CL31-A1,2026-06-05T10:01:08Z,A,req-A31,obj-a31,object_created,f3cb55c918c464d737e1f56af21c4922406bc9ed98a84705a849fd5fc6af94b7,77,tenant_only
+CL31-B1,2026-06-05T10:01:09Z,B,req-B31,obj-b31,object_created,08e88adae052d5338e247a0d5169abba2bb97d94583002b29cbe4e716b90ce9d,77,tenant_only
+CL31-A2,2026-06-05T10:03:00Z,A,req-A31,obj-a31,link_configuration_active,f3cb55c918c464d737e1f56af21c4922406bc9ed98a84705a849fd5fc6af94b7,77,anyone_with_link

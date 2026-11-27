@@ -1,0 +1,6 @@
+[
+  {"id":"I-001","path":["details","known_device"],"equals":false},
+  {"id":"M-001","path":["details","destination"],"equals":"archive@example.invalid"},
+  {"id":"C-001","path":["details","forward_rule_authorized"],"equals":false},
+  {"id":"V-002","path":["details","complete"],"equals":false}
+]

@@ -1,0 +1,79 @@
+{
+  "backend": "llm",
+  "candidate_ids": [
+    "E-01",
+    "E-02",
+    "E-03"
+  ],
+  "case_id": "C-IA-01",
+  "endpoint_host": "127.0.0.1:1234",
+  "errors": [],
+  "input_sha256": "f7bafba3ad8b6622e1f0885241868959ab54b28ecde832eae6fd09c2462e0001",
+  "max_tokens": 1400,
+  "model_id": "books-ai-qa",
+  "proposal": {
+    "case_id": "C-IA-01",
+    "decision": "abstain",
+    "evidence_ids": [
+      "E-01",
+      "E-02",
+      "E-03",
+      "E-04",
+      "E-05",
+      "E-06"
+    ],
+    "hypotheses": [
+      {
+        "evidence_ids": [
+          "E-01",
+          "E-02",
+          "E-03",
+          "E-06"
+        ],
+        "text": "Compromised service account A is used to launch administrative tools on E-7, indicating an active intrusion."
+      },
+      {
+        "evidence_ids": [
+          "E-02",
+          "E-03",
+          "E-04",
+          "E-06"
+        ],
+        "text": "Legitimate but unauthorized use of service account A for maintenance tasks on E-7, flagged due to lack of explicit approval in maintenance window."
+      }
+    ],
+    "next_queries": [
+      {
+        "reason": "Check if any other change records explicitly authorize admin tool usage on E-7 or service account A.",
+        "site_id": "sitio-uno",
+        "tool": "read_change"
+      },
+      {
+        "reason": "Investigate additional sign-in logs for account A to check for patterns or other suspicious activities.",
+        "site_id": "sitio-uno",
+        "tool": "read_identity"
+      }
+    ],
+    "questions": [
+      "Is there any approved change ticket or authorization specifically covering administrative tool usage on E-7 during this window?",
+      "Can the network gaps after 07:45 be resolved to determine if lateral movement occurred?",
+      "Does the account owner recognize the specific context or purpose of the sign-in on E-7?"
+    ],
+    "site_id": "sitio-uno"
+  },
+  "proposal_sha256": "c0a25f2f73666651e918a9695710b9951f61d774f7d0258a878145aeb9f8fb57",
+  "proposed_queries": 2,
+  "query_budget": 2,
+  "reasoning_effort": "none",
+  "retrieved_procedures": [
+    "SOP-01",
+    "SOP-02"
+  ],
+  "source_coverage": {
+    "endpoint": "complete",
+    "identity": "complete",
+    "network": "partial"
+  },
+  "status": "awaiting_l1_review",
+  "task": "hunt"
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "C-31",
+  "verified_source_files": 9,
+  "object_a_bytes_equal_batch_a": true,
+  "object_b_same_size_different_bytes": true,
+  "a_candidate_ids": [
+    "H31-02",
+    "NW31-A",
+    "CL31-A1"
+  ],
+  "a_candidate_time_order": true,
+  "b_object_id": "obj-b31",
+  "link_state_ids": [
+    "CL31-A2"
+  ],
+  "observed_access_ids": [
+    "AC31-01"
+  ],
+  "external_read_ids_in_supplied_log": [],
+  "anonymous_reads_covered": false,
+  "complete_outside_window": false,
+  "human_operator": "undetermined"
+}
